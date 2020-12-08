@@ -223,3 +223,122 @@ in a wallet you always try to keep on hand
 > * **Background Feature: Rumor Mill.** Via your personal rumor mill and connection to 4CHAN and Reddit big-brains, you can surmise a great deal about Mementians' secrets: identities of blackhats and corrupt agents, who are involved in spying or smuggling, or who would purchase or craft illegal goods without batting an eyelash. Whenever a noteworthy crime or mysterious happening occurs in the city, you immediately have a list of 1d4 suspects who, if they aren't involved, have a strong chance of knowing who is.
 ***
 
+# ORIGIN
+These tables detail your birth, your parents, your general
+family, and the events which punctuate your life, the good
+and bad, the loves and the tragedies. The following pages
+comprise a loose flowchart in which to build a life, creating
+the significant events that will hopefully pop up during a
+campaign.
+Start with parenting (A1), and then move onto siblings
+(B1), then onto life events (C1). Several tables are referred
+to several times.
+
+***
+## A1- PARENTING 
+_What happened to one or both of your parents?_
+| Choose or roll 1d20  | 
+| ------------- |
+| **1-11** Both parents are alive. (Go to A2-Status)  | 
+| **12-14** Orphan – Your parents are dead. (Go to A3-Casualty, then go to A5-Surrogate)  | 
+| **15-17** Abandoned – Your parents are gone, but unlikely dead. (Go to A4, then go to A5-Surrogate) |
+| **18-20** One parent is absent. (1-10. Mother; 11-20. Father) (1-10. Go to A3-Casualty; 11-20. Go to A4-Separation) (Also go to A2-Status)|
+
+## A2-STATUS
+_What standing are your parents and family in?_
+| Choose or roll 1d20  | 
+| ------------- |
+| **1-8** Your family has had its highs and lows, but you’ve got nothing to complain about. |
+| **9** A bad business deal bankrupted the estate—you’ve got nothing. |
+| **10** A parent or parents were abusive; you hated them. |
+| **11** Your family got swept up in a cult. |
+| **12** Parents favored you or a sibling at the expense of others. There might be resentment. |
+| **13** Unpredictable employment moved your family from neighborhood to neighborhood, never establishing roots.     |
+| **14** You lived a bucolic life (on a farm, off the grid).     |
+| **15** Your family is a cog in a well-oiled corporate or government machine.     |
+| **16** Your family sold you into slavery—whether out of selfishness or extreme need, makes no difference to you.    |
+| **17** Trauma tore the family apart, and you’ve never fully recovered.    |
+| **18** The family would be better off without you. You are damaged.    |
+| **19** Your parents are criminals, and that’s the source of some stress. You don’t need to follow in their footsteps.     |
+| **20** Your family is embroiled in a rebellion. It’s respectable, but also dangerous.     |
+
+## A3-CASUALTY
+_Someone close to you died. What happened?_
+| Choose or roll 1d20  | 
+| ------------- |
+| **1-2** Murdered in a targeted attack (it was not random violence). |
+| **3-4** Murdered by gang violence. |
+| **5-6** Assassinated by a corporation/organization. |
+| **7-8** Assassinated by the government. |
+| **9-10** Killed in a terrorist strike—he/she was not a target, but the location was. |
+| **11-12** Died by natural causes. (cancer, diabetes, etc.).     |
+| **13-14** Died in a viral outbreak.     |
+| **15-16** Suicide—you could deny it, but it’s the truth.     |
+| **17-18** Killed in an accident (fire, vehicle crash, drowning, etc.).    |
+| **19-20** Casualty of armed conflict.    |
+
+## A4-SEPARATION
+_Someone close to you is no longer around. Why?_
+| Choose or roll 1d20  | 
+| ------------- |
+| **1-3** Amnesia—the memories of you are gone. |
+| **4-6** In hiding, probably to protect you. |
+| **7-9** Confinement (jail, concentration camp). |
+| **10-12** Vanished, just like that. |
+| **13-15** Kidnapped, you’re sure of it. |
+| **16-18** Separation, for your safety or someone else’s.     |
+| **19-20** There were psychological problems in place. Maybe they were committed.     |
+
+## A5-SURROGATE
+_Someone raised you other than your parents._
+| Choose or roll 1d20  | 
+| ------------- |
+| **1-4** You were raised by relatives. (go to A1-Parenting again) |
+| **5-6** You bounced through foster homes. |
+| **7-8** You were reared on the streets (gang). |
+| **9-10** You joined a cult or monastery. |
+| **11-12** You were raised in an orphanage. |
+| **13-14** You were adopted. (go to A1-Parenting again)     |
+| **15-16** An inheritance paid for a private school.     |
+| **17-18** You joined a military organization.            |
+| *19-20** Your family is atypical (animals, monsters, machines, etc.).            |
+
+## B1-SIBLINGS
+_Did you have brothers and/or sisters? If so, how many?_
+| Choose or roll 1d20  | 
+| ------------- |
+| **1-6** You are an only child. |
+| **7-11** You have 1 sibling. |
+| **12-15** You have 2 siblings. |
+| **16-17** You have 3 siblings. |
+| **18-19** You have 4 siblings. |
+| **20** You have 5 siblings.     |
+_After determining the number of siblings, go to B2_
+
+## B2-SIBLING RIVALRY
+_Is your sibling older or younger, and by how much?_
+| Choose or roll 1d20  | 
+| ------------- |
+| **1-2** Baby Sister |
+| **3-5** Slightly younger sister |
+| **6** Twin sister |
+| **7-9** Slightly older sister |
+| **10** Matriarch sister |
+| **11-12** Baby brother     |
+| **13-15** Slightly younger brother         |
+| **16** Twin brother           |
+| **17-19** Slightly older brother           |
+| **20** Patriarch brother          |
+
+## B3-SIBLING VIEWPOINT
+_What does your sibling think of you?_
+| Choose or roll 1d20  | 
+| ------------- |
+| **1-6** The sibling is a sibling, love, and rivalry will always be there. |
+| **7-9** Your sibling is also your best friend. |
+| **10-12** The sibling loves you, but you don’t see eye to eye. |
+| **13-14** The sibling worships the very ground you walk on. You respect that. |
+| **15-16** The sibling has issues with you, which may or may not be justified. |
+| **17-18** You and the sibling don’t talk. They may hate you; you may hate them.     |
+| **19** Feelings are moot—your sibling is dead (go to A3-Causality).         |
+| **20** Feelings are moot—your sibling is no longer around (go to A4-Separation).         |
