@@ -183,7 +183,7 @@ from distractions or complications in your life.
 > * **Skill/Tool Proficiencies.** One skill or artisan tool/musical instrument, which you have expertise in.
 > * **Languages.** One language of your choice
 > * **Equipment.** One set of artisan tools or an instrument, a trophy or award, 15 credits in a wallet
-> * **Background feature: Name Dropping.** You know and have met any number of powerful people while pursuing your talent and some of them might even remember you. You might be able to wrangle minor assistance from a major figure in Mementos, at the DM's discretion. Additionally, the commonfolk treat you with deference, and your talent and the stories you tell might be good for a free meal or a place to sleep.
+> * **Background feature: Name Dropping.** You know and have met any number of powerful people while pursuing your talent and some of them might even remember you. You might be able to wrangle minor assistance from a major figure in Mementos, at the DM's discretion. Additionally, the commonfolk treat you with deference, and your talent might be entertaining enough for a free meal or a safe place to sleep.
 
 > ## REGULAR JOE
 > You don’t consider yourself special—you don’t excel in any
