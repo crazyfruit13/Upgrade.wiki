@@ -118,7 +118,7 @@ skills, from martial arts to winemaking. While you should
 select a faith (real or fictitious) that you were raised in,
 your opinion of that faith or religion, in general, is unrelated
 to the selection of this background.
-> * **Skill Proficiencies.** Religion and Nature or Medicine 
+> * **Skill Proficiencies.** Religion and Insight or Medicine 
 > * **Languages.** One language of your choice
 > * **Equipment.** Holy items (if said faith endorses them)
 including books and symbols, a set of common clothes
