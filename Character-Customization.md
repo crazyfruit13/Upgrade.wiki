@@ -662,6 +662,13 @@ rules on vehicles and how they are controlled.
 Increase your Strength or Dexterity score by 1, to a maximum
 of 20. You also gain proficiency with exo-armor.
 
+## CROSSFIRE
+Increase your Dexterity or Intelligence score by 1, to a
+maximum of 20.
+Any ability you have requiring an ally within 5-feet of
+an enemy is now extended to any ally with a firearm within
+20 feet of an enemy.
+
 ## FIGEDY FINGERS
 Increase your Intelligence or Wisdom score by 1, to a maximum
 of 20. When crafting technology, the credits you can expend per
