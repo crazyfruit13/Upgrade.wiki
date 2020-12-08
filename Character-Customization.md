@@ -530,7 +530,7 @@ each day until you reach the market value of the item (this
 is called a build schedule). You must have widgets or parts
 on hand.
 Alternately, you can attempt to make an Intelligence
-(Engineering) check—the result -10 and multiplied by
+(Arcana) check—the result -10 and multiplied by
 your character level is how much in credits you progress instead
 of taking the standard 5 credits each day. This value can increase
 with the use of engineering kits.
