@@ -557,7 +557,7 @@ trying to affect.
 You can take a day of downtime
 and make an Intelligence (Engineering) to recover the hit
 points of damaged items or machines. The number of hit
-points recovered is equal to the result of your skill check -
+points recovered is equal to the result of your skill check +
 10. This does not apply to mecha (see Mecha)
 This value can be adjusted with an appropriate engineering
 kit. If the kit is more advanced than the item being
