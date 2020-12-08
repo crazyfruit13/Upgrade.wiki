@@ -520,7 +520,7 @@ allowing you to craft, modify, and repair devices.
 These include electronics, general machines, exo-armor,
 mecha, techan armor, techan weapons, and vehicles.
 
-### Crafting. (ENGINEERING USES YOUR BASE INT MOD FOR THIS + PROF BONUS IF APPLICABLE)
+### Crafting. (ENGINEERING USES YOUR ARCANA MOD FOR THIS)
 Crafting technology deviates slightly from
 crafting mundane items. Not only are you required to be
 proficient in Intelligence (Arcana), but you also must
