@@ -152,7 +152,7 @@ This may act in opposition to your upbringing or
 the environment in which you lived, where ignorance and
 blind faith can be the norm. This may not lead to a life of
 science, but simply one that embraces change.
-> * **Skill Proficiencies.** History and Arcana or Medicine
+> * **Skill Proficiencies.** History, Arcana, or Medicine
 > * **Tool Proficiencies.** One set of artisan tools
 > * **Languages.** Two languages of your choice
 > * **Equipment.** A set of common clothes, a handful of E-books preloaded on your tablet,
