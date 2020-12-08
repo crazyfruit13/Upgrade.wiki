@@ -507,10 +507,10 @@ Doesn’t matter what ‘it’ is._
 Knowing where the "on" switch is and understanding a
 point/click interface is a common skill expected of everyone.
 Computer Use covers more advanced concepts like
-hardware modification, upgrade, and maintenance, which replaces Intelligence (Arcana).  
+hardware modification, upgrade, and maintenance.  
 Computer Use is also employed in the researching of online
 materials. You can attempt the repair or modification of a
-computer, circumvent security, create programs, you
+computer, circumvent security, create programs, which replaces Intelligence (Arcana). You
 replace Intelligence (Investigation) when researching a
 subject.
 
