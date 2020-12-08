@@ -411,7 +411,9 @@ Constitution saving throw.
 There are three ways to die in Upgrade.
 
 **1.** You can fail a DC 15 Constitution saving throw after suffering a mortal head injury when dying and roll a 6.
+***
 **2.** You are reduced to a hit point value equal to your negative bloodied value.
+***
 **3.** You fail three Death Saving Throws before being stabilized.
 
 These supersede rules regarding instant death in traditional
