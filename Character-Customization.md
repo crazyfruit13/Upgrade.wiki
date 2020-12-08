@@ -185,7 +185,6 @@ from distractions or complications in your life.
 > * **Equipment.** One set of artisan tools or an instrument, a trophy or award, 15 credits in a wallet
 > * **Background feature: Name Dropping.** You know and have met any number of powerful people while pursuing your talent and some of them might even remember you. You might be able to wrangle minor assistance from a major figure in Mementos, at the DM's discretion. Additionally, the commonfolk treat you with deference, and your heritage and the stories you tell might be good for a free meal or a place to sleep.
 
-> Work with your DM to determine the details of your discovery and its impact on the campaign.
 > ## REGULAR JOE
 > You don’t consider yourself special—you don’t excel in any
 one thing. And yet, you are still a unique and interesting
