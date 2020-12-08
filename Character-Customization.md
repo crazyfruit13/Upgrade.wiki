@@ -342,3 +342,43 @@ _What does your sibling think of you?_
 | **17-18** You and the sibling don’t talk. They may hate you; you may hate them.     |
 | **19** Feelings are moot—your sibling is dead (go to A3-Causality).         |
 | **20** Feelings are moot—your sibling is no longer around (go to A4-Separation).         |
+
+# LIFE EVENTS
+***
+
+This is the one section you cannot choose, where you must
+gamble the events of your life. After selecting your current
+age, roll 1d6+4 or select a value between 5 and 10. the final
+result is the number of life-changing events that occurred
+in your past, in the order in which they are rolled.
+You can spread the events around as much as you’d like,
+and they can even be swapped around if it best suits the
+backstory the DM is approving.
+You can assume each event marks one year of your life.
+If older, each event could occur every few years. If younger,
+the events could occur over a matter of a few months.
+Roll on the Life Episodes table (C1) for each event.
+Each time tragedy is rolled, it cannot be
+rolled again before a windfall is rolled, and vice-versa.
+
+## C1-LIFE EPISODES 
+| Roll 1d20  | 
+| ------------- |
+| **1-4** Tragedy (go to C2-Tragedy) |
+| **5-8** Friendship (go to D1-Friendship) |
+| **9-12** Enemy (go to E1-Enemy) |
+| **13-15** Romance (go to F1-Romance) |
+| **16-20** Windfall (go to C3-Windfall) |
+
+## C2-TRAGEDY
+| Roll 1d20  | 
+| ------------- |
+| **1-2** **Injury.** You suffer a crippling wound. This could be from (1-10) an accident or (11-20) in a battle. Roll 1d20 to determine the extent of the injury. **1-10.** Most of the damage is internal or psychological; most people don’t notice. **11-12.** You have scars or burns across your body, but most can be covered by clothes. If a critical hit is scored on you, you are stunned until the end of your next turn. **13-14.** You suffered facial scars or burns. You have disadvantage with Charisma (Persuasion) checks. **15-16.** You developed hearing problems. You have disadvantage with any ability check that requires hearing. If you also have the Bad Hearing shortcoming, you are entirely deaf instead. **17.** You developed a limp. It’s noticeable and may require a cane. Your speed is reduced by 5 ft. **18.** You lost a hand. Without cybernetics, your functionality is severely reduced. You lose the function of one hand. **19.** An internal injury never fully healed. It’s not visible, but it affects you. Your hit points are reduced by 2 at 1st level, and you gain 1 hit point less every additional level achieved. **20.** You lost an eye, replaced with a false eye or patch. Without cybernetics, you cannot score a critical hit. |
+| **3-4** **Addiction** You developed an substance addiction. You can try to kick the habit in-game, but it shouldn’t be easy. _If separated from your fix for more than a day, you are poisoned until your addiction is satisfied._ Roll 1d20. **1-6** Caffeine **7-11** Alchohol **12-14** _Real Food_ **15-16** Tobacco **17-18** Prescription Drugs **19** Amphetamines **20** Opioids  |
+| **5-6** **Psychological Trauma.** You suffered an ordeal that left permanent emotional scars or even a behavioral addiction. Roll 1d20 to determine the trauma. **1-10.** You wake up every morning suddenly. You are slightly moody. You sweat on occasion in stressful situations. These are minor manifestations that don’t affect you significantly, but friends notice. **11-12.** You’re an alcoholic. If separated from alcohol for more than a day, you are poisoned until your addiction is satisfied. **13-14.** You developed a stutter and have issues with public speaking. You have disadvantage with both Charisma (Persuasion) and Charisma (Intimidation) checks. **15-16.** You suffer from nightmares. Even if no one notices, it affects you. After you wake from being unconscious, you have disadvantage to ability checks and attack rolls for five minutes. **17-18.** You suffer from migraines. You have disadvantage with Intelligence ability checks. **19-20.** You love gambling, but this is not necessarily limited to games; you may place yourself at risk to achieve the same stimulus.
+| **7-10** **Lover, friend, or relative killed.** Which one dies can be up to you or the DM, but it should be a lover or friend established through life events or a relative from your immediate family. (Go to A3-Casualty) |
+| **11-12** **Pursued by Criminals.** You have crossed some very dangerous people and are now being hunted. This may continue to the present or be resolved in the same event or a later event. Roll 1d20 to determine who pursues you. **1-6.** You crossed a small gang, forcing you to avoid certain areas. **7-11.** A minor crime organization put a mark on you. **12-15.** You crossed a prominent crime family. **16-18.** You ticked off a major crime syndicate with connections across the land. **19-20.** Turns out, you cut the finger of a massive criminal body with shell corporations and influence over governments. Whoops! |
+| **13-14** **Pursued by the Law.** From tax evasion to premeditated murder, an arrest was issued with your face and name. You and/or the DM can decide if the accusation was legitimate or not. Perhaps you were framed. That aspect is up to choose (and should be assumed for the major crimes). The severity of the crime and the lengths people will go to your capture is not. Roll 1d20 to determine who pursues you. **1-6.** You honestly don’t know the big deal, but someone does. Outside of a few police officers that know you, most others won’t even bother chasing you. **7-11.** It’s a relatively minor offense (petty theft, drug use) in a small neighborhood, though still warranting jail time. **12-15.** It’s a significant crime (grand theft, drug dealing), though you are relatively safe if you avoid the Upper City. **16-18.** The Bureau or MPD, LLC. have posted rewards for information leading to your capture. This sort of crime (individual murder, organized crime, serial robbery, sex crimes) is considered severe. **19-20.** The NSA & Netwatch is dedicated to your capture. Information regarding you has spread to every corner of the globe. This crime is nothing less than terrorism, spree killings, or serial murder. |
+| **15-16** **Debt.** What you owe can be financial or personal. It could be to a government or to one person. Roll 1d20 to determine to what extent you owe. **1-6.** Someone, somewhere, did you a favor, something you needed at the time. This is not entirely financial, but they can call on you anytime for help. **7-11.** You were saddled with incredible amounts of debt, which thankfully, you have resolved in your later life. However, the stigma of that liability lingers, preventing you from taking chances financially or even getting approved for credit. **12-16.** Your debt derives from some awful decisions, decisions that you are still paying for. Your debt is 1d6x100 credits. When paid by a later event or in-game, your obligation is fulfilled. **17-18.** There is no legal recourse; this is bad. You owe some influential people a lot of money. You better appease them or make installments; otherwise, you might find a price on your head. Your debt is 1d6x1,000 credits. When paid by a later event or in-game, your obligation is fulfilled. **19-20.** In cash or blood, you must repay this obligation. In lieu of a hazardous mission, your debt is massive. Your debt is 1d6x10,000 credits. When paid by a later event or in-game, your obligation is fulfilled. |
+| **17-18** **Imprisonment** You’ve been either kidnapped or sent to prison. Whether or not it’s warranted or how you got out at the end is up to you or the GM. Roll 1d20 to determine the number of months served. |
+| **19-20** **Failure** Your career has faltered. Something you have been working on for a very long time has failed miserably. You may need to reconsider your goals, perhaps even your direction in life. Roll 1d20 to determine how badly you screwed up. **1-7.** The failure cost you financially. You lose 3d6x10 credits from starting money. **8-12.** You lose your current status at your employment. If you had a rank, you are demoted. If it was a corporate job, you were banished to a lower floor. **13-17.** You were fired outright or placed on leave. If in the military, you are busted down to private. **18-20.** You lose everything, your position, your rank, and any hope of following that career again. What did you do? It might have been unethical. Was it warranted? Were you framed? |
