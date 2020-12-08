@@ -268,7 +268,7 @@ _Someone close to you died. What happened?_
 | **3-4** Murdered by gang violence. |
 | **5-6** Assassinated by a corporation/organization. |
 | **7-8** Assassinated by the government. |
-| **9-10** Killed in a terrorist strike—he/she was not a target, but the location was. |
+| **9-10** Killed in a terrorist strike—they were not a target, but the location was. |
 | **11-12** Died by natural causes. (cancer, diabetes, etc.).     |
 | **13-14** Died in a viral outbreak.     |
 | **15-16** Suicide—you could deny it, but it’s the truth.     |
