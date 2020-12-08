@@ -1,1 +1,1 @@
-![](https://imgur.com/etpRUMF)
+![Upgrade Logo](https://i.imgur.com/etpRUMF.jpg)
