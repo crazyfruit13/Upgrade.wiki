@@ -501,7 +501,7 @@ are still together, and how things are coming along._
 
 # SKILLS AND PROFICIENCIES 
 ***
-## COMPUTER USE (INTELLIGENCE (ARCANA/INVESTIGATION)
+## COMPUTER USE (INTELLIGENCE ARCANA/INVESTIGATION)
 _When in doubt, turn it off and on again.
 Doesn’t matter what ‘it’ is._
 Knowing where the "on" switch is and understanding a
