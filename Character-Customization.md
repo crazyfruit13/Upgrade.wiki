@@ -501,7 +501,7 @@ are still together, and how things are coming along._
 
 # SKILLS AND PROFICIENCIES 
 ***
-## COMPUTER USE (INTELLIGENCE)
+## COMPUTER USE (INTELLIGENCE (ARCANA/INVESTIGATION)
 _When in doubt, turn it off and on again.
 Doesn’t matter what ‘it’ is._
 Knowing where the "on" switch is and understanding a
@@ -514,7 +514,7 @@ computer, circumvent security, create programs, you
 replace Intelligence (Investigation) when researching a
 subject.
 
-## ENGINEERING (INTELLIGENCE) 
+## ENGINEERING (BASE INTELLIGENCE MOD) 
 This is a broad skill dealing with all applications of technology,
 allowing you to craft, modify, and repair devices.
 These include electronics, general machines, exo-armor,
@@ -546,7 +546,7 @@ _level, you can spend 5 (base) x 10 (level) x 3 (kit) = 150 credits a_
 _day without rolling. If deciding to roll one day, and your_
 _result is a 20, you can spend 10 (roll) x 10 (level) x 3 (kit) =_
 _300 credits that day._
-### Disarm Electronic Locks. 
+### Disarm Electronic Locks. (SLEIGHT OF HAND OR THIEVES/HACKER TOOLS USING INT AS MOD)
 When attempting to disarm a
 trap or break through a lock using an Engineering tool kit,
 you can use Intelligence (Engineering) granted you have a
