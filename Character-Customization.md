@@ -523,7 +523,7 @@ mecha, techan armor, techan weapons, and vehicles.
 ### Crafting. (ENGINEERING USES YOUR BASE INT MOD FOR THIS + PROF BONUS IF APPLICABLE)
 Crafting technology deviates slightly from
 crafting mundane items. Not only are you required to be
-proficient in Intelligence (Engineering), but you also must
+proficient in Intelligence (Arcana), but you also must
 possess the appropriate Engineering kit. If so, then you can
 expend 5 credits multiplied by your character level in widgets
 each day until you reach the market value of the item (this
