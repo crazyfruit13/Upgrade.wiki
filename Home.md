@@ -1,1 +1,1 @@
-Welcome to the Upgrade wiki!
+![](https://imgur.com/Omc5I1t)
