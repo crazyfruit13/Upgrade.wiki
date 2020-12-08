@@ -70,6 +70,7 @@ money’s presence.
 > * **Tool Proficiencies.** One musical instrument
 > * **Languages.** Two languages of your choice
 > * **Equipment.** A set of fine clothes, 100 credits in a fancy, leather wallet
+> * **Background Feature: Glitterboy/girl.** As a member of one of the elite families of Mementos, you may pass through checkpoints without paying bribes or being subjected to questioning & searches, mingle among the glitterfolk unquestioned, and impress those on the lookout for wealthy patrons. You are welcome in the Upper City and may stay there after dark without being harassed or evicted. Your word is accepted over others' without question, and any corruption among police or government officials tends to work in your favor, not against you—at least until you make some effort to expose it.
 
 > ## BRUISER
 > This is not a record of your physical capacity. You may not
@@ -85,6 +86,7 @@ and probably remained with you for the rest of your life.
 > * **Languages.** One language of your choice
 > * **Equipment.** A trophy from a fight (official or informal),
 20 verdigris hued credits, common clothes
+> * **Background Feature: Bad Reputation** No matter where you go, people are afraid of you due to your reputation. When you are in a civilized settlement, you can get away with minor criminal offenses, such as refusing to pay for food at a tavern or breaking down doors at a local shop, since most people will not report your activity to the authorities.
 
 > ## DELINQUENT
 > You dabbled in some form of criminal activity, as little as
@@ -102,6 +104,7 @@ matters.
 > * **Tool Proficiencies.** Thieves’ tools
 > * **Languages.** One language of your choice
 > * **Equipment.** Common clothes, and 15 credits worth of stolen goods from the [Gear & Equipment ](https://github.com/crazyfruit13/Upgrade/wiki/Gear-&-Equipment) section
+> * **Background Feature: Criminal Connections.** In Mementos, crime is just another business. As a result, you can arrange a meeting with a low-ranking operative of nearly any corporation, glitterfolk family, crew, government institution, or—certainly a Mr. Johnson. This operative will hear you out and, at their discretion, take your information or request up their chain of command. These meetings almost always occur in shady venues.
 
 > ## DISCIPLE
 > A large chunk of your early life was spent in prayer, surrounded
@@ -119,6 +122,7 @@ to the selection of this background.
 > * **Languages.** One language of your choice
 > * **Equipment.** Holy items (if said faith endorses them)
 including books and symbols, a set of common clothes
+> * **Background Feature: Religious Community.** You're tightly connected with the religious community of Mementos. You know if religion has a following in the city and any places that faith openly congregates and the neighborhoods those faithful typically inhabit. While this isn't remarkable for most of the city's larger faiths, keeping track of the hundreds of religions newcomers bring with them is no mean feat.
 
 > ## DRIFTER
 > By force or by choice, you have moved from location to
@@ -134,6 +138,7 @@ why has yet to be determined.
 > * **Languages.** Two languages of your choice
 > * **Equipment.** A set of common clothes, backpack, bedroll,
 blanket, 5 credits in an antique format no longer circulated
+> * **Background Feature: City Secrets.** You know the secret patterns and flow to cities and can find passages through the urban sprawl that others would miss. When you are not in combat, you (and companions you lead) can travel between any two locations in the city twice as fast as your speed would normally allow.
 
 > ## INTELLECTUAL
 > It’s not a matter of how smart you are but more your choice
@@ -147,11 +152,14 @@ This may act in opposition to your upbringing or
 the environment in which you lived, where ignorance and
 blind faith can be the norm. This may not lead to a life of
 science, but simply one that embraces change.
-> * **Skill Proficiencies.** Arcana or History
+> * **Skill Proficiencies.** History and Arcana or Medicine
 > * **Tool Proficiencies.** One set of artisan tools
 > * **Languages.** Two languages of your choice
 > * **Equipment.** A set of common clothes, a handful of E-books preloaded on your tablet,
 15 credits
+ * **Background Feature: Researcher.** When you attempt to learn or recall a magical or scientific fact, if you don't know that information, you know where and from whom you can obtain it. Usually, this information comes from a quick Google search, or sometimes from a government facility, a library, a university, or an independent scholar or other learned person or creature. Knowing where the information can be found doesn't automatically enable you to learn it; you might need to offer bribes, favors, or other incentives to induce people to reveal their secrets.
+
+Your DM might rule that the knowledge you seek is secreted away in an inaccessible place, or that it simply can't be found. Unearthing the deepest secrets of the multiverse can require an adventure or even a whole campaign.
 
 > ## LABORER
 > You’ve always appreciated the value of a day’s work. You
@@ -167,16 +175,18 @@ with creative arts, a need has been instilled to contribute to society tangibly.
 > * **Languages.** One language of your choice
 > * **Equipment.** One set of artisan tools, 50 well-earned
 credits
+> * **Background feature: Social Vengeance.** You've lived your entire life in the Lower or Outer City of Mementos. You grew up seeing arrogant glitterfolk flaunt their wealth while your hardworking neighbors struggled. As a result, you know how eager commoners in Mementos are to see any glitterboy/girl get what they deserve. While in a busy part of the Lower City or Outer City of Mementos, you can spend 2d10 minutes to convince 1d6 commoners to perform a non-illegal act that inconveniences a member of the MPD, LLC. or Megacorp agent, a glitterboy/girl, or some other wealthy-looking individual.
 
 > ## PRODIGY
-> To the detriment of other aspects of your life, you excel overwhelmingly in one talent. It could be a sport, a musical instrument, or perhaps even programming. You picked up a fascination early in life and thought of nothing else. Thankfully, there was a support structure in place, allowing you to follow your dream. Someone put the instrument in your hand, dropped you in front of a computer, or paid for university. Perhaps your obsession drives you to exclude your other desires, or perhaps it is your welcome retreat
+> To the detriment of other aspects of your life, you excel overwhelmingly in one talent. It could be a sport, a musical instrument, or perhaps even programming. You picked up a fascination early in life and thought of nothing else. Thankfully, there was a support structure in place, allowing you to follow your dream. Someone put the instrument in your hand, dropped you in front of a computer, or paid for university. Perhaps your obsession drives you to exclude your other desires, or perhaps it is your welcome retreat.
 from distractions or complications in your life.
 > * **Skill Proficiencies.** One skill of your choice
 > * **Tool Proficiencies.** One set of artisan tools or a musical instrument 
 > * **Languages.** One language of your choice
 > * **Equipment.** One set of artisan tools or an instrument, a trophy or award, 15 credits in a wallet
-> * **Background feature.** You gain expertise in a skill, instrument, or tool you have proficiency with.
+> * **Background feature: Name Dropping.** You know and have met any number of powerful people while pursuing your talent and some of them might even remember you. You might be able to wrangle minor assistance from a major figure in Mementos, at the DM's discretion. Additionally, the commonfolk treat you with deference, and your heritage and the stories you tell might be good for a free meal or a place to sleep.
 
+Work with your DM to determine the details of your discovery and its impact on the campaign.
 > ## REGULAR JOE
 > You don’t consider yourself special—you don’t excel in any
 one thing. And yet, you are still a unique and interesting
@@ -193,6 +203,7 @@ including you, has any expectation that you will.
 > * **Tool Proficiencies.** Any one tool or vehicle  
 > * **Languages.** One language of your choice
 > * **Equipment.** 25 credits in a wallet-always good to have loose change.
+> * **Background Feature: The Real City.** You know the Mementos most people ignore, the dog-eat-dog world of the homeless and unfortunate. You know where to go in the Lower City and Outer City for anonymity. In these slums and alley camps, you can get a damp bed and a bad meal, but also a degree of privacy and no questions asked. Living here isn't comfortable, but it's unlikely anyone will find you—and you can stay as long as you want.
 
 > ## SMOOTH TALKER
 > As a mirror to the recluse, you find interacting with people
@@ -209,5 +220,6 @@ out.
 > * **Languages.** One language of your choice
 > * **Equipment.** One gaming set, a set of fine clothes, and 50 credits
 in a wallet you always try to keep on hand
+> * **Background Feature: Rumor Mill.** Via your personal rumor mill and connection to 4CHAN and Reddit big-brains, you can surmise a great deal about Mementians' secrets: identities of blackhats and corrupt agents, who are involved in spying or smuggling, or who would purchase or craft illegal goods without batting an eyelash. Whenever a noteworthy crime or mysterious happening occurs in the city, you immediately have a list of 1d4 suspects who, if they aren't involved, have a strong chance of knowing who is.
 ***
 
