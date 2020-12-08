@@ -483,9 +483,9 @@ _Your relationship encountered several complications._
 | **5-7** Your romantic interest’s family and/or friends hate you. |
 | **8-11** There is a romantic rival involved trying to divide you to. (Go to E1-ENEMY and gain a new rival). |
 | **12-15** You fight constantly and/or you are professional rivals. |
-| **16-18** Tragic love. Why? WHY? WHHHYYYYYY!? (Go to A3-CASUALTY) |
-| **19** Both of you come from different walks of life, and it puts pressure on the relationship. There may not be internal pressures, but there may be external ones. |
-| **20** The two of you differ in ethnicity or race. There may not be internal pressures, but there may be external ones. |
+| **16-18** Both of you come from different walks of life, and it puts pressure on the relationship. There may not be internal pressures, but there may be external ones. |
+| **19** The two of you differ in ethnicity or race. There may not be internal pressures, but there may be external ones. |
+| **20** Tragic love. Why? WHY? WHHHYYYYYY!? (Go to A3-CASUALTY) |
 
 ## F3-RELATIONSHIP STATUS
 _You are currently in a relationship. Roll to see if you two
@@ -497,5 +497,184 @@ are still together, and how things are coming along._
 | **9-12** This is the one. You get married. |
 | **13-15** You have a child. |
 | **16-18** It has started to go downhill because of complications. (Go to F2-COMPLICATIONS) |
-| **19-20** Something bad happened. _Roll 1d20_ **1-10:** You get separated. Go to A4-SEPARATION. **1-20:** Your partner dies. Go to A3-CASUALTY.  |
+| **19-20** Something bad happened. _Roll 1d20_ **1-10:** You get separated. Go to A4-SEPARATION. **11-20:** Your partner dies. Go to A3-CASUALTY.  |
+
+# SKILLS AND PROFICIENCIES 
+***
+## COMPUTER USE (INTELLIGENCE)
+_When in doubt, turn it off and on again.
+Doesn’t matter what ‘it’ is._
+Knowing where the "on" switch is and understanding a
+point/click interface is a common skill expected of everyone.
+Computer Use covers more advanced concepts like
+hardware modification, upgrade, and maintenance, which replaces Intelligence (Arcana).  
+Computer Use is also employed in the researching of online
+materials. You can attempt the repair or modification of a
+computer, circumvent security, create programs, you
+replace Intelligence (Investigation) when researching a
+subject.
+
+## ENGINEERING (INTELLIGENCE) 
+This is a broad skill dealing with all applications of technology,
+allowing you to craft, modify, and repair devices.
+These include electronics, general machines, exo-armor,
+mecha, techan armor, techan weapons, and vehicles.
+
+### Crafting. (ENGINEERING USES YOUR BASE INT MOD FOR THIS + PROF BONUS IF APPLICABLE)
+Crafting technology deviates slightly from
+crafting mundane items. Not only are you required to be
+proficient in Intelligence (Engineering), but you also must
+possess the appropriate Engineering kit. If so, then you can
+expend 5 credits multiplied by your character level in widgets
+each day until you reach the market value of the item (this
+is called a build schedule). You must have widgets or parts
+on hand.
+Alternately, you can attempt to make an Intelligence
+(Engineering) check—the result -10 and multiplied by
+your character level is how much in credits you progress instead
+of taking the standard 5 credits each day. This value can increase
+with the use of engineering kits.
+The tech level of your engineering kit affects the speed
+of your build, being a multiplier affecting the number of credits
+you can invest per day of use. A TL1 kit thus cannot affect
+your build time, while a TL5 kit allows you to spend 5
+times more credits than generally for a day’s work. You cannot
+build other kits or medical injections.
+_For Example, if the item you are trying to build costs_
+_5,000 credits and you possess a TL3 Engineering kit and are 10th_
+_level, you can spend 5 (base) x 10 (level) x 3 (kit) = 150 credits a_
+_day without rolling. If deciding to roll one day, and your_
+_result is a 20, you can spend 10 (roll) x 10 (level) x 3 (kit) =_
+_300 credits that day._
+### Disarm Electronic Locks. 
+When attempting to disarm a
+trap or break through a lock using an Engineering tool kit,
+you can use Intelligence (Engineering) granted you have a
+tool kit of at least equal tech level of the device you are
+trying to affect.
+
+### Recover Hit Points. (ENGINEERING REPLACES ARCANA FOR THIS CHECK)
+You can take a day of downtime
+and make an Intelligence (Engineering) to recover the hit
+points of damaged items or machines. The number of hit
+points recovered is equal to the result of your skill check -
+10. This does not apply to mecha (see Mecha)
+This value can be adjusted with an appropriate engineering
+kit. If the kit is more advanced than the item being
+repairs, add the difference to the hit points recovered. If
+the other way around, the recovered hit points are reduced
+(if repairing a TL2 item with a TL4 kit, you gain a +2 bonus
+to the hit points recovered—if reversed, it becomes a -
+2 penalty).
+The repair cost in widgets for each day is equal to the
+number of hit points recovered x 5.
+
+### Reverse Engineer. (ENGINEERING REPLACES INVESTIGATION FOR THIS CHECK)
+You can use the Intelligence
+(Engineering) skill to convert technology into widgets to
+be used in the creation of other technology. Each attempt
+to reverse engineer an item takes six hours. Reverse engineering
+destroys the item being selected. The end result is
+you acquire one-fifth of the item’s value in widgets.
+Sabotage. You can use Intelligence (Engineering) skill
+to sabotage devices and vehicles. With this technique, you
+can inflict effects instantly or when certain conditions occur.
+You can only attempt sabotage against a target which
+you can incapacitate logically. The DM can refuse a sabotage
+attempt if you have no way of accessing vital components
+in the target. The DM may also require you to spend
+time gaining access to said components.
+There are hundreds of different effects you can accomplish
+with sabotage. Effects last until the effect is repaired
+unless stated otherwise. Effects can be repaired by a contested
+Intelligence (Engineering) check or with specific
+solutions to each problem (breaking open a door instead of
+fixing the sabotage).
+
+### Mecha. Intelligence (ENGINEERING BASE INT MOD + PROF BONUS IF PROFICIENT IN ARCANA AND TINKERS/SMITHS TOOLS) 
+can be used to build, modify, or repair mecha. Unlike most equipment,
+because mecha fall into an abstract definition of technology,
+they are not listed with a tech level; instead, the DM
+determines which tech level players mecha fall into and
+which tech level of kit is required; unless mecha are commonplace
+in your setting, a good guideline is one TL higher
+than the setting standard. Once sorted, you must possess
+that kit to conduct any work on mecha (see [Mecha](https://github.com/crazyfruit13/Upgrade/wiki/Mecha)).
+
+## SCIENCES. (INTELLIGENCE- REPLACING NATURE, HISTORY, AND MEDICINE AS NEEDED)
+This is the general study of the applications of the unaltered
+rules that govern the real world. It deals with broad
+studies like Biology, Astronomy, and Geography and into
+further specific fields of expertise like Biochemistry and
+Astrophysics. Given enough dedication, you could earn
+grants and degrees, specializing in a field of study to better
+your species and the natural world. Being a top mind of the
+profession could enable you to unravel a genome or to design
+and build your own superconducting supercollider.
+You do not have to specify a field of expertise. This
+skill refers to a general knowledge of science. You use this
+skill for general scientific observations.
+
+## MECHA PROFICIENCY (GAINED WHEN YOU COMPLETE BUILDING A MECHA)
+Although similar to vehicles, mecha don’t follow the rules
+regarding vehicles in the Equipment chapter. When you
+receive mecha proficiency, you gain the ability to operate
+all the mecha utilizing the same cockpit configuration as
+your mecha. Therefore, if your mecha utilizes a virtual
+cockpit, you are trained to use any mecha utilizing a virtual
+cockpit, but you have no training with a mecha utilizing
+thought control.
+If a mecha transforms outside of a beast or humanoid form
+into something operating identically to a vehicle listed
+here, it turns into a vehicle, requiring the correct proficiency.
+
+## Vehicle Proficency 
+If proficient with a vehicle, you know how to drive or pilot
+said vehicle and any situation. There are five types of vehicle
+proficiency—light ground, heavy ground, super-heavy
+ground, aircraft, watercraft. If possessing one, you know
+how to control all vehicles of that type. So, if you ride a
+bike, you can ride them all. Although not entirely accurate
+given the broad range of technology seen across the world,
+this is a compromise to prevent clutter.
+Routine tasks such as ordinary driving don’t require a
+check. You only make a check when experiencing unusual
+circumstances (such as stormy weather or a slippery surface),
+performing a stunt, driving at high speeds, or if trying
+to operate a vehicle while being attacked or attacking.
+If you fail a Dexterity check with a vehicle, you must
+suffer the consequences. This can include a second chance
+to recover, a slide, or a crash. Some stunts are easy, and
+they neither require a skill check nor have consequences.
+If you are crashing, you often lose control of your vehicle
+and cannot perform any checks involving your vehicle
+until the crash is resolved. In most crashes, you continue
+your remaining movement in the direction you were previously
+pointed. In others (like catastrophic jumps), you immediately
+stop your movement.
+See Vehicle Rules in the Equipment chapter for detailed
+rules on vehicles and how they are controlled.
+
+# NEW FEATS
+***
+
+## EXO-ARMOR PROFICIENCY 
+Increase your Strength or Dexterity score by 1, to a maximum
+of 20. You also gain proficiency with exo-armor.
+
+## FIGEDY FINGERS
+Increase your Intelligence or Wisdom score by 1, to a maximum
+of 20. When crafting technology, the credits you can expend per
+day (or longer with a mismatched engineering kit) is considered to be double your allocated value.
+
+## FIREARM EXPERTISE 
+Increase your ranged attack ability score by 1, to a maximum
+of 20.
+You can reload one clip, magazine, or cell using fifteen
+feet of unspent movement.
+Before making a ranged attack with a firearm that you
+are proficient with, you can choose to take a -5 penalty to
+the attack roll. If the attack hits, you add +10 to the attack’s
+damage.
+
 
