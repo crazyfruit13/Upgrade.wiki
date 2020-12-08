@@ -471,7 +471,7 @@ joy or misery._
 | **12-15** You met and are still together. This may be the one. |
 | **16-18** You met someone, but from the beginning, there were complications. _(Go to F2-COMPLICATIONS)_ |
 | **19-20** Tragic love. Why? WHY? WHHHYYYYYY!? (Go to A3-CASUALTY) |
-_If you roll this Life Event multiple times while having a partner roll Go to F3-RELATIONSHIP STATUS to see how your relationship advances._
+_If you roll this Life Event multiple times while having a partner, Go to F3-RELATIONSHIP STATUS to see how your relationship advances._
 
 ## F2-COMPLICATIONS
 _Your relationship encountered several complications._
