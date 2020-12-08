@@ -157,7 +157,7 @@ science, but simply one that embraces change.
 > * **Languages.** Two languages of your choice
 > * **Equipment.** A set of common clothes, a handful of E-books preloaded on your tablet,
 15 credits
- * **Background Feature: Researcher.** When you attempt to learn or recall a magical or scientific fact, if you don't know that information, you know where and from whom you can obtain it. Usually, this information comes from a quick Google search, or sometimes from a government facility, a library, a university, or an independent scholar or other learned person or creature. Knowing where the information can be found doesn't automatically enable you to learn it; you might need to offer bribes, favors, or other incentives to induce people to reveal their secrets.
+> * **Background Feature: Researcher.** When you attempt to learn or recall a magical or scientific fact, if you don't know that information, you know where and from whom you can obtain it. Usually, this information comes from a quick Google search, or sometimes from a government facility, a library, a university, or an independent scholar or other learned person or creature. Knowing where the information can be found doesn't automatically enable you to learn it; you might need to offer bribes, favors, or other incentives to induce people to reveal their secrets.
 
 > Your DM might rule that the knowledge you seek is secreted away in an inaccessible place, or that it simply can't be found. Unearthing the deepest secrets of the multiverse can require an adventure or even a whole campaign.
 
@@ -186,7 +186,7 @@ from distractions or complications in your life.
 > * **Equipment.** One set of artisan tools or an instrument, a trophy or award, 15 credits in a wallet
 > * **Background feature: Name Dropping.** You know and have met any number of powerful people while pursuing your talent and some of them might even remember you. You might be able to wrangle minor assistance from a major figure in Mementos, at the DM's discretion. Additionally, the commonfolk treat you with deference, and your heritage and the stories you tell might be good for a free meal or a place to sleep.
 
-Work with your DM to determine the details of your discovery and its impact on the campaign.
+> Work with your DM to determine the details of your discovery and its impact on the campaign.
 > ## REGULAR JOE
 > You don’t consider yourself special—you don’t excel in any
 one thing. And yet, you are still a unique and interesting
