@@ -483,7 +483,7 @@ _Your relationship encountered several complications._
 | **12-15** You fight constantly and/or you are professional rivals. |
 | **16-18** Both of you come from different walks of life, and it puts pressure on the relationship. There may not be internal pressures, but there may be external ones. |
 | **19** The two of you differ in ethnicity or race. There may not be internal pressures, but there may be external ones. |
-| **20** Tragic love. Why? WHY? WHHHYYYYYY!? (Go to A3-CASUALTY) |
+| **20** You or your partner is actively having an affair. |
 
 ## F3-RELATIONSHIP STATUS
 _You are currently in a relationship. Roll to see if you two
