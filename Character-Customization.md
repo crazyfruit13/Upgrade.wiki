@@ -546,7 +546,7 @@ _level, you can spend 5 (base) x 10 (level) x 3 (kit) = 150 credits a_
 _day without rolling. If deciding to roll one day, and your_
 _result is a 20, you can spend 10 (roll) x 10 (level) x 3 (kit) =_
 _300 credits that day._
-### Disarm Electronic Locks. (SLEIGHT OF HAND OR THIEVES/HACKER TOOLS USING INT AS MOD)
+### Disarm Electronic Locks. (SLEIGHT OF HAND OR ENGINEERING TOOLKIT USING INT AS MOD)
 When attempting to disarm a
 trap or break through a lock using an Engineering tool kit,
 you can use Intelligence (Engineering) granted you have a
