@@ -392,7 +392,110 @@ rolled again before a windfall is rolled, and vice-versa.
 | **7-8** **Combat Training.** You gain admittance in a self-defense class or find a martial arts/weapons teacher. You spend an extended time specializing in a craft apart from your usual training. Each time you gain this windfall, you learn an additional tier. **`Tier 1.`** You gain 1d4 weapon proficiencies. **`Tier 2.`** You gain a +2 bonus to initiative. **`Tier 3.`** Your speed increases by +5 feet. **`Tier 4.`** You gain 1 feat. |
 | **9-10** **Education Grant.** People believe you’re smart and throw money your way to develop your skills further. Each time you gain an education grant, you gain proficiency in one skill or tool of your choice as well as one additional language. |
 | **11-12** **Recognition.** You have been bestowed a well-deserved award, perhaps a gilded trophy. Maybe a medal. This doesn’t assume a contest. If in the military, you receive medals; you don’t win them. If in academia, you receive acknowledgment for a peer-reviewed paper that has advanced your field. You have advantage on Charisma (Persuasion) checks with other people in the same field that know of your achievements.|
-| **13-14** **Positive Side Effect.** Well, that was unexpected. You have been subjected to a medical experiment, a yet untested treatment to a condition you suffer from, or something latent hidden for many years has finally manifested itself. Roll on the Genetic Benefit Table    |
+| **13-14** **Positive Side Effect.** Well, that was unexpected. You have been subjected to a medical experiment, a yet untested treatment to a condition you suffer from, or something latent hidden for many years has finally manifested itself. Gain a feat.    |
 | **15-16** **Reputation / Rank.** If in the military, you achieve a promotion. If on contract, you can raise your prices based on reputation alone. You are given more authority, influence over underlings or employees. This may have reaching aftereffects in the game. _You have advantage on Charisma (Intimidation) checks with other people under your command or influence._           |
 | **17-18** **Recovery** You recover from one effect from the Tragedy table you are suffering from (chosen by you or the DM).
-| **19-20** **Personal Treasure.** You discovered, was bequeathed, or were given something of value, something you treasure more than most other things, something you neither should sell or even want to (not that you would get anything, as selling it would only net you 1/10 its original value.) Select one item worth 5,000 credits from the [Gear & Equipment ](https://github.com/crazyfruit13/Upgrade/wiki/Gear-&-Equipment) section.
+| **19-20** **Personal Treasure.** You discovered, was bequeathed, or were given something of value, something you treasure more than most other things, something you neither should sell or even want to (not that you would get anything, as selling it would only net you 1/10 its original value.) Select one item worth 5,000 credits or less from the [Gear & Equipment ](https://github.com/crazyfruit13/Upgrade/wiki/Gear-&-Equipment) section.
+
+## D1-FRIENDSHIP
+_You found a friend. Good for you. Roll 1d20 to determine_
+_how you met. Gender and race are up to you. Friends are_
+_different than earned favors or informants. Friends can be_
+_there for you in a pinch, help you out, but they should not_
+_be taken advantage of. They can be at home waiting for a_
+_phone call, or side-by-side with you in the neck of battle_
+_(as an NPC)._
+| Roll 1d20  | 
+| ------------- |
+| **1-2** You reconnect with a relative (cousin, uncle, lost sibling, etc.) |
+| **3-4** A previous romantic interest. Either you separated prior and reconnected later, or the relationship didn’t work, and you remained as friends. |
+| **5-6** An old childhood friend, either that you’ve never lost contact with or one you bumped into and realized no time had really passed. |
+| **7-8** A co-worker or a comrade you shared basic training with. |
+| **9-10** You owed this person a favor, or they owed you. Turns out you two both like the same things. The debt has long since been paid. |
+| **11-12** This person had known your family or mutual friends for years, and you always considered them as family.    |
+| **13-14** It started as a teacher or mentor relationship, but after the classes were concluded, you two stayed in touch.     |
+| **15-16** An old enemy, if you have one, and it makes sense. You two came to an understanding.     |
+| **17-18** You two met through shared interests or mutual friends. It’s boring, but it’s also common.    |
+| **19-20** They were more like a foster-parent, or rather the closest one you had to one, or the one you wished you had.    |
+
+## E1-ENEMY
+_Yikes. You really got someone’s hackles up. Decide on who
+the person is, what caused it, and what the other will do
+when encountered. Gender and age are up to you. If a
+combination doesn’t work, the DM is more than welcome
+to order a re-roll._
+| Roll 1d20  | 
+| ------------- |
+| **1-2** Alas, not all friendships end well. A friend you picked up becomes an enemy. |
+| **3-4** A relationship you are currently in ends very badly. Or else someone you used to date comes back intending to destroy your life. |
+| **5-6** Regardless of blood, some lines still cannot be crossed. A relative is no longer a friend. |
+| **7-8** Either someone that bullied you or someone you bullied in your youth returns. |
+| **9-10** A coworker in a higher position wants to keep you down. As long as they are above you, you’ll never advance. |
+| **11-12** Someone under your authority wants to bring you down to their level.     |
+| **13-14** Someone you work with (a co-worker on equal footing) has it in for you.     |
+| **15-16** A criminal is out for you.     |
+| **17-18** Someone with a lot of weaponry (like in military or law enforcement) really doesn’t like you.    |
+| **19-20** Make sure you filed your taxes because even the slightest slip could bring down the wrath from this government official with a lot of bureaucratic clout.    |
+
+## E2-WHO DOES WHAT
+_How angry are either of you? One of you can take this really
+personally. Choose logically who is the more cross (or if
+both sides are equally irate), then roll below._
+| Choose an option or roll 1d20   | 
+| ------------- |
+| **1-4** The crossed individual (or both) will try to kill the other when given a chance, no remorse. Is that going too far? |
+| **5-8** The crossed individual (or both) wants to beat the living snot out of the other. Maybe it’s something you both need to get out of your system. |
+| **9-12** The crossed individual (or both) wants to destroy the other’s life, to suffer for years and years. |
+| **13-16** The crossed individual (or both) have been prepping some choice zingers to fling at the other at the first opportunity. |
+| **17-20** It’s just best you just avoid each other. |
+
+## E3-WHAT CAN BE THROWN
+_The influence of your enemy—what they can throw at
+you, assuming there’s motivation for doing so._
+| Choose an option or roll 1d20  | 
+| ------------- |
+| **1-6** Despite any authority, your enemy will only handle matters personally. |
+| **7-11** Your enemy can bring in a small group, like a gang, retinue, or a few employees. A line is drawn about bringing in more. |
+| **12-15** Your enemy will bring in dozens of people if necessary, calling on the right people to bring you down. |
+| **16-18** Your enemy has power and influence across hundreds and can call on favors as well. Uh oh. |
+| **19-20** Your enemy will move heaven and earth to destroy you and may be able to do so. You’re screwed. |
+
+## F1-ROMANCE
+_Aww…Sweet. You found someone important in your life.
+It might have been a quick fling or a much longer affair.
+Roll for the type of relationship unless it’s a continuation of
+a prior relationship, its current status, and it's potential for
+joy or misery._
+| Roll 1d20  | 
+| ------------- |
+| **1-6** You met someone, dated for a spell, but ultimately it didn’t work out after only a few weeks or months. The breakup might not have been mutual, but these things happen all the time. |
+| **7-11** You met someone, dated for a while, and are currently separated. (Go to A4-SEPARATION) |
+| **12-15** You met and are still together. This may be the one. |
+| **16-18** You met someone, but from the beginning, there were complications. _(Go to F2-COMPLICATIONS)_ |
+| **19-20** Tragic love. Why? WHY? WHHHYYYYYY!? (Go to A3-CASUALTY) |
+_If you roll this Life Event multiple times while having a partner roll Go to F3-RELATIONSHIP STATUS to see how your relationship advances._
+
+## F2-COMPLICATIONS
+_Your relationship encountered several complications._
+| Choose an option or roll 1d20  | 
+| ------------- |
+| **1-4** Your family and/or friends hate your romantic interest. |
+| **5-7** Your romantic interest’s family and/or friends hate you. |
+| **8-11** There is a romantic rival involved trying to divide you to. (Go to E1-ENEMY and gain a new rival). |
+| **12-15** You fight constantly and/or you are professional rivals. |
+| **16-18** Tragic love. Why? WHY? WHHHYYYYYY!? (Go to A3-CASUALTY) |
+| **19** Both of you come from different walks of life, and it puts pressure on the relationship. There may not be internal pressures, but there may be external ones. |
+| **20** The two of you differ in ethnicity or race. There may not be internal pressures, but there may be external ones. |
+
+## F3-RELATIONSHIP STATUS
+_You are currently in a relationship. Roll to see if you two
+are still together, and how things are coming along._
+| Choose an option or roll 1d20  | 
+| ------------- |
+| **1-4** It’s going very well. If it wasn’t before, it is now. If it was previously, congratulations. |
+| **5-8** The relationship is as before. Nothing has changed. |
+| **9-12** This is the one. You get married. |
+| **13-15** You have a child. |
+| **16-18** It has started to go downhill because of complications. (Go to F2-COMPLICATIONS) |
+| **19-20** Something bad happened. _Roll 1d20_ **1-10:** You get separated. Go to A4-SEPARATION. **1-20:** Your partner dies. Go to A3-CASUALTY.  |
+
