@@ -82,7 +82,7 @@ You have been called scrappy, not always open to
 instigate an attack but always open to ending one. Unlike
 other backgrounds, this mentality started early in school
 and probably remained with you for the rest of your life.
-> * **Skill Proficiencies.** Athletics or Acrobatics
+> * **Skill Proficiencies.** Intimidation and Athletics or Acrobatics
 > * **Languages.** One language of your choice
 > * **Equipment.** A trophy from a fight (official or informal),
 20 verdigris hued credits, common clothes
@@ -118,7 +118,7 @@ skills, from martial arts to winemaking. While you should
 select a faith (real or fictitious) that you were raised in,
 your opinion of that faith or religion, in general, is unrelated
 to the selection of this background.
-> * **Skill Proficiencies.** Religion or Nature
+> * **Skill Proficiencies.** Religion and Nature or Medicine 
 > * **Languages.** One language of your choice
 > * **Equipment.** Holy items (if said faith endorses them)
 including books and symbols, a set of common clothes
@@ -134,7 +134,7 @@ perhaps you lived out of a vehicle or a small apartment.
 Maybe you have no connections at all and live your
 life one day at a time. You may be a runaway or an orphan—
 why has yet to be determined.
-> * **Skill Proficiencies.** Deception or Survival
+> * **Skill Proficiencies.** Deception and Survival
 > * **Languages.** Two languages of your choice
 > * **Equipment.** A set of common clothes, backpack, bedroll,
 blanket, 5 credits in an antique format no longer circulated
@@ -170,7 +170,7 @@ sibling following blue-collar work, a pursuit in mining,
 manufacturing, or construction. Perhaps they were a firefighter
 or a paramedic. Despite a possible lingering fascination
 with creative arts, a need has been instilled to contribute to society tangibly. You don't have to be strong, just committed.
-> * **Skill Proficiencies.** Animal Handling or Athletics
+> * **Skill Proficiencies.** Athletics and Animal Handling or Survival 
 > * **Tool Proficiencies.** One set of artisan tools
 > * **Languages.** One language of your choice
 > * **Equipment.** One set of artisan tools, 50 well-earned
@@ -180,8 +180,7 @@ credits
 > ## PRODIGY
 > To the detriment of other aspects of your life, you excel overwhelmingly in one talent. It could be a sport, a musical instrument, or perhaps even programming. You picked up a fascination early in life and thought of nothing else. Thankfully, there was a support structure in place, allowing you to follow your dream. Someone put the instrument in your hand, dropped you in front of a computer, or paid for university. Perhaps your obsession drives you to exclude your other desires, or perhaps it is your welcome retreat.
 from distractions or complications in your life.
-> * **Skill Proficiencies.** One skill of your choice
-> * **Tool Proficiencies.** One set of artisan tools or a musical instrument 
+> * **Skill/Tool Proficiencies.** One skill or artisan tool/musical instrument, which you have expertise in.
 > * **Languages.** One language of your choice
 > * **Equipment.** One set of artisan tools or an instrument, a trophy or award, 15 credits in a wallet
 > * **Background feature: Name Dropping.** You know and have met any number of powerful people while pursuing your talent and some of them might even remember you. You might be able to wrangle minor assistance from a major figure in Mementos, at the DM's discretion. Additionally, the commonfolk treat you with deference, and your heritage and the stories you tell might be good for a free meal or a place to sleep.
@@ -215,7 +214,7 @@ actions would gather the interest of others, encouraging
 you to continue the practice. You can’t stand remaining
 still in front of a computer, or in isolation. You have to get
 out.
-> * **Skill Proficiencies.** Persuasion or Intimidation
+> * **Skill Proficiencies.** Persuasion and Intimidation, Deception, or Performance 
 > * **Tool Proficiencies.** One gaming set  
 > * **Languages.** One language of your choice
 > * **Equipment.** One gaming set, a set of fine clothes, and 50 credits
