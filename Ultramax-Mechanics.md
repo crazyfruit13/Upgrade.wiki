@@ -145,6 +145,7 @@ time, the defender dictates most of the defense modifiers.
 | Concealment, total | +8 |
 | Cover, half | +2 |
 | Cover, three-quarters  | +5 |
+| Cover, full  | +8 |
 | Dash action | +1 |
 | Dodge Action | +Dex Mod |
 | Invisible | +8 |
