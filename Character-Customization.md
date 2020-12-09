@@ -327,6 +327,7 @@ _Is your sibling older or younger, and by how much?_
 | **16** Twin brother           |
 | **17-19** Slightly older brother           |
 | **20** Patriarch brother          |
+After determining the age of your siblings, go to B3
 
 ## B3-SIBLING VIEWPOINT
 _What does your sibling think of you?_
@@ -461,9 +462,7 @@ you, assuming there’s motivation for doing so._
 ## F1-ROMANCE
 _Aww…Sweet. You found someone important in your life.
 It might have been a quick fling or a much longer affair.
-Roll for the type of relationship unless it’s a continuation of
-a prior relationship, its current status, and it's potential for
-joy or misery._
+Roll for its current status, and see if it brings you joy or misery._
 | Roll 1d20  | 
 | ------------- |
 | **1-6** You met someone, dated for a spell, but ultimately it didn’t work out after only a few weeks or months. The breakup might not have been mutual, but these things happen all the time. |
@@ -471,7 +470,7 @@ joy or misery._
 | **12-15** You met and are still together. This may be the one. |
 | **16-18** You met someone, but from the beginning, there were complications. _(Go to F2-COMPLICATIONS)_ |
 | **19-20** Tragic love. Why? WHY? WHHHYYYYYY!? (Go to A3-CASUALTY) |
-_If you roll this Life Event multiple times while having a partner, Go to F3-RELATIONSHIP STATUS to see how your relationship advances._
+_If you roll this Life Event multiple times while having a partner, Go to F3-RELATIONSHIP STATUS to see how your relationship is advancing._
 
 ## F2-COMPLICATIONS
 _Your relationship encountered several complications._
