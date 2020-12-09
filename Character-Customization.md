@@ -311,6 +311,7 @@ _Did you have brothers and/or sisters? If so, how many?_
 | **16-17** You have 3 siblings. |
 | **18-19** You have 4 siblings. |
 | **20** You have 5 siblings.     |
+
 _After determining the number of siblings, go to B2_
 
 ## B2-SIBLING RIVALRY
@@ -327,6 +328,7 @@ _Is your sibling older or younger, and by how much?_
 | **16** Twin brother           |
 | **17-19** Slightly older brother           |
 | **20** Patriarch brother          |
+
 After determining the age of your siblings, go to B3
 
 ## B3-SIBLING VIEWPOINT
