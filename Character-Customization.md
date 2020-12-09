@@ -472,7 +472,7 @@ Roll for its current status, and see if it brings you joy or misery._
 | **12-15** You met and are still together. This may be the one. |
 | **16-18** You met someone, but from the beginning, there were complications. _(Go to F2-COMPLICATIONS)_ |
 | **19-20** Tragic love. Why? WHY? WHHHYYYYYY!? (Go to A3-CASUALTY) |
-_If you roll this Life Event multiple times while having a partner, Go to F3-RELATIONSHIP STATUS instead to see how your relationship is advancing._
+_If you roll this Life Event while having a partner, proceed to F3-RELATIONSHIP STATUS instead to see how your relationship is advancing._
 
 ## F2-COMPLICATIONS
 _Your relationship encountered several complications._
