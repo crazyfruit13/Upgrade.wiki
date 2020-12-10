@@ -276,7 +276,7 @@ rules as used in vanilla 5th edition, except as follows:
 
 * When using a melee weapon within 5ft. of an enemy, you ignore the armor penalty to aimed shots.
 
-**Size. ** Like firearms, melee weapons can be enlarged for
+**Size.** Like firearms, melee weapons can be enlarged for
 Large users (exo-armor). If one is purchased this way, it
 cannot be used by Medium-sized users.
 
