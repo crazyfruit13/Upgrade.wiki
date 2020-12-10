@@ -1,1 +1,820 @@
-lorem ipsum
+Unlike traditional fantasy settings, characters are
+unlikely to replace every piece of gear they have
+every few months in a modern world. Individuals
+can possess and upgrade weapons or armor that can be carried with
+them throughout their lives. The equipment below reflects that.
+
+# TECH LEVEL
+An item’s Tech Level is an indicator of how advanced its
+technology is. Most items have a Tech Level (TL) of 0,
+meaning they have no considerable advantage over other
+items. Higher levels involve lasers, magnetics, powered armor,
+and plasma weapons, which are not available in most
+traditional settings. Equipment is listed as having a TL of 1, 2,
+3, 4, or 5. If an item doesn’t have an indicated TL, it is 0.
+
+***
+
+### Tech Level 0
+This level covers the entirety of civilized history until the
+early industrial era, stopping before the harnessing of electric
+power, everything from the discovery of the wheel to its use
+in manufacturing.
+
+**Vehicles.** Gliders or basic aeroforms. Both ground and
+aircraft are limited to archaic steam power.
+
+**Weapons**. All weapons rely on steam or chemical propellants
+with simple loading mechanisms. The blunderbuss and
+musket are examples.
+
+**Medical.** Natural healing. TL0 benefits more from discovered
+human knowledge about biology than the tools that
+were developed consequently. Surgery can cure most
+wounds, but recovery can last a while.
+
+### Tech Level 1 (Common)
+At this level, machines come into their own. Internal combustion
+and steam power is perfected. 
+
+**Vehicles.** Ground vehicles are run off steam or internal
+combustion. The fact they are mass-produced is the real achievement. Aircraft are flown
+by manual controls and receive propulsion from propellers.
+
+**Weapons.** Bolt action rifles and revolvers. Cartridge-fed
+firearms are common.
+
+**Medical.** The implementation of the scientific method
+and laboratory research allows for the production of drugs and vaccines.  
+
+### Tech Level 2 (Uncommon)
+At this level, almost every form of technology has integrated
+electronics and advanced computer control. Electrification
+is commonplace in this tier. 
+
+**Vehicles.** Ground vehicles now have electronics; some
+offer climate control. Aircraft now possess fly-by-wire, vectored
+thrust, and vertical-take-off capacity.
+
+**Weapons.** Computer tracking and targeting. Infrared
+and thermal imaging is available, but not standard.
+Firearms haven’t changed but have grown more complicated
+with advanced reloading and higher firing rates. Advances
+in construction make them lighter with larger calibers.
+
+**Medical.** Computer diagnostic beds, MRIs, and X-Rays.
+
+### Tech Level 3 (Rare)
+Refinements in the manipulation of magnetic fields and
+energy levels characterize this stage. Computers now control
+most of this tier and link citizens together.
+
+**Vehicles.** Vertical take-off fan craft and wingless jets
+keep aircraft aloft, are much more stable, and can fly rings
+around the more primitive craft. Aircraft designs are no longer
+dominated by their massive aeroforms. Ground vehicles
+still use wheels, but now mass transit magnetic vehicles
+appear as an alternative.
+
+**Weapons.** There will always be bullets, but the rise of
+both railcannons and self-propelled projectiles offers alternatives.
+Laser weaponry in its infancy. Advanced magnetics.
+Prototype exo-armor appears.
+
+**Medical.** Most known diseases are curable. Healing
+time cut to one-third with medical attention. Nanotech
+healing.
+
+### Tech Level 4 (Very Rare) -- Current place in the timeline
+At this level, alternate energy and advances in nuclear
+power have created an energy surplus. Nanotechnology is
+ubiquitous.
+
+**Vehicles.** Robots appear beyond the role of “dumb
+tool.” Exo-armor is mass-produced. Wheeled traffic virtually
+nonexistent or, if it exists, can traverse any terrain. Ramjets
+shrink and provide massive thrust in small packages,
+revolutionizing transportation outside of magnetic-traffic.
+
+**Weapons.** Laser weapons “tunable.” Heavy Plasma weaponry.
+
+**Medical.** Nanotechnology can heal any wounds and
+even regenerate limbs.
+
+### Tech Level 5 (Legendary) -- The "next" step of advancement 
+Any sufficiently advanced technology would be indistinguishable
+from magic.
+
+**Vehicles.** Common antigravity.
+
+**Weapons.** Disruptors, vapor rifles, disintegrator weaponry.
+
+**Medical.** Complete body reconstruction.
+
+# POWER
+Many of the objects in the following sections require power cells.
+A required power cell is included in the item’s purchase
+price (two with weapons). Power cells are not interchangeable.
+“MacGyvering” a power solution with improper
+power cells requires a DC15 Intelligence (Engineering)
+check and results in a kludge that only allows 1d4 uses,
+after which the device is completely ruined.
+If a weapon’s ammunition capacity or an item’s consumption
+capacity is listed alongside a “B,” “M,” or “H,”
+then that item uses a battery cell.
+
+***
+
+### Power Cells
+The three different types of power cells are as follows.
+
+**Basic (B).** These cells are for smaller items and cost 2 credits
+each. Ten power cells weigh 1 lb.
+
+**Medium (M).** These cells power many weapons, smaller
+vehicles, and larger equipment. They cost 10 credits each.
+One power cell weighs 0.25 lb.
+
+**High (H).** These cells are large, powerful, and usually
+reserved for huge weapons and massive energy equipment.
+They cost 40 credits each. One power cell weighs 2 lb.
+
+**Techno-Organic**
+Although several bioweapons are introduced later, a crafty druid or scientist can create energy cells with the proper materials.
+
+
+A basic energy cell can be crafted for 5 credits worth of materials.
+
+
+A medium energy cell can be crafted for 25 credits worth of materials.
+
+
+A high energy cell can be crafted for 70 credits worth of materials.
+
+# WEAPONS
+The weapons covered here are grouped into the following
+categories based on their general utility. They do not fall
+into the normal categories of simple or martial weapons.
+***
+
+### Heavy Weapons
+These large weapon systems require a tripod, a base, a
+platform, or any other stable point from which to fire.
+
+**Properties.** Heavy weapons use the same general rules
+as ranged weapons, except as follows:
+
+• Because of their cumbersome nature, if you move or
+are moved any distance, you have disadvantage on
+attack rolls with a heavy weapon until the beginning of
+your next turn.
+
+• Unless mounted, heavy weapons require at least
+Strength 15 to use. If not mounted or if wielded by
+someone of lesser strength, attacks have disadvantage,
+and after firing, the target is knocked prone.
+
+_These weapons may be purchased for a Large user_
+_(e.g.: exo-armor). If so, the heavy weapon counts as a two-handed_
+_weapon. It can no longer be used by Medium-sized users._
+
+| Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
+| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+### Small Arms, One-Handed
+These single-handed firearms are renowned for their ease
+of use and compact style, making them natural choices for
+those preferring stealth.
+
+**Properties.** One-handed small arms use the same general
+rules as ranged weapons, except as follows:
+
+• You do not have disadvantage on attack rolls if you are
+within 5 feet of a hostile creature.
+
+• One-handed small arms cannot be wielded by Large or
+larger creatures (e.g., exo-armor).
+
+• You do not suffer disadvantage on ranged attack rolls if
+you are prone and proficient with the weapon you are
+using.
+
+• If your Strength is 13 or higher, one-handed small arms gain the light property if they lack it.
+
+| Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
+| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+### Small Arms, Two-Handed
+These are larger, slightly clumsier weapons usually preferred
+for longer ranges and high stopping power. With the
+development of technology, the latter became less a factor,
+but two-handed arms have the capacity for larger magazine
+capacities, greater accuracy, and the option of fast automatic
+fire.
+
+**Properties.** Two-handed small arms use the same general
+rules as ranged weapons, except as follows:
+
+• Because of their cumbersome nature, if you move or
+are moved more than 5 feet, you suffer a –2 penalty to
+attack rolls with two-handed small arms until the beginning
+of your next turn.
+
+_These weapons may be purchased for a Large user_
+_(e.g.: exo-armor). If so, a two-handed small arm counts as a_
+_one-handed small arm. It can no longer be used by Medium-_
+_sized users._
+
+| Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
+| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+### Super Heavy Weapons
+These are weapons with the potential of incredible damage
+but balance that with a cumbersome design. These large
+weapon systems require a tripod, a base, a platform, or any
+other stable point from which to fire.
+
+**Properties.** Super heavy weapons use the same general
+rules as ranged weapons, except as follows:
+
+• Super heavy weapons come equipped with a tripod
+(unless mounted on a vehicle or exo-armor).
+
+• You must use an action to plant a super heavy weapon
+in the ground. Once planted, it cannot be moved unless
+you use an action to uproot it. If you fire a nonplanted
+super heavy weapon, you suffer disadvantage
+on attack rolls with the weapon. If your Strength is less
+than 18, immediately after the attack, you are pushed 5
+feet and knocked prone.
+
+_These weapons may be purchased for a Large user_
+_(e.g.: exo-armor). If so, a super heavy weapon counts as a_
+_heavy weapon. It can no longer be used by Medium-sized_
+_users._
+
+| Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
+| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+### Melee Weapons
+Close combat is not the focus of the modern high-tech military.
+Though a knife will always be standard equipment, it
+is more often used as a utility item rather than a weapon, at
+least until the pistol runs out of bullets. However, the
+laser sword and monomolecular whips are perfect choices for silent takedowns and infiltration missions.
+
+**Properties.** Melee weapons use the same general
+rules as used in vanilla 5th edition, except as follows:
+
+* When using a melee weapon within 5ft. of an enemy, you ignore the armor penalty to aimed shots.
+
+**Size. ** Like firearms, melee weapons can be enlarged for
+Large users (exo-armor). If one is purchased this way, it
+cannot be used by Medium-sized users.
+
+**Power.** Like firearms, you only use a charge when you
+make an attack with a melee weapon that has an energy
+cell. Using the weapon for intimidation does not expend
+energy (unless you want it to).
+
+| Weapon  | Cost |   Damage | WT. | TL | Properties |
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | 
+| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  |
+
+### Demolitions
+Regardless if you throw it or set it, the controlled, sudden
+expansion of energy remains a popular option in military
+uses. In Upgrade, we divide these demolitions into
+two variations, grenades and explosives.
+
+**Grenades** These explosives come equipped with either an impact
+detonator or a 1-round timer detonator (exploding at the
+beginning or end of your next turn—your choice), chosen
+when you use the grenade. They can be thrown or fired
+from a launcher without requiring an Intelligence
+(Demolitions) check. A grenade can still be used with another
+detonator, but this requires a separate detonator and
+the use of the Intelligence (Demolitions) skill to plant it.
+Some modified grenades can still be thrown, but most cannot. 
+
+**Explosives** All explosives require a separate detonator. Some explosives
+are not designed to be used as one (like fuel) and may
+be overly or insufficiently sensitive as well as cumbersome.
+Explosives can be triggered without an Intelligence
+(Demolitions) check, but one is required to plant a detonator
+or at least some form of trigger.
+
+**Range** All grenades and explosives 2 lb. or less can be thrown by
+Medium-sized targets to a range of 60 feet. You cannot
+effectively throw explosives larger than 5 lb. The DM can
+alter these values if the thrower has a higher strength or is
+larger.
+
+| Weapon  | Cost |   Damage | EXP | WT. | TL | Properties |
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
+| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+# WEAPON PROPERTIES 
+
+***
+
+### Level Feature
+Several weapons feature additional properties that are unlocked
+when the character using that weapon reaches a
+certain level. The level is indicated with the feature.
+
+### Natural 20 Effects
+Many weapon properties impose an additional effect if the
+attacker rolls a natural 20. This specifies a natural 20,
+which counts as a critical hit, though a critical hit that does
+not come from a natural 20 does not activate this effect
+(this includes class abilities that turn hits into critical hits).
+Only **rolling** a natural 20 will activate a natural 20 effect. (Action point use does not activate a Natural 20 effect).
+
+### AP (Armor Piercing)
+This weapon ignores a target's resistance to the weapon's
+damage type (e.g. a piercing weapon ignores resistance to
+piercing). If the target has fantasy damage resistances, the
+weapon also counts as magical, silver, and adamantine.
+If an opponent has immunity to the weapon’s damage
+type and the weapon has the AP property, the opponent
+has only resistance to that weapon instead of immunity.
+Armor that is damaged by an AP weapon has its Hardness value reduced by one, and by two on a critical hit. 
+Thankfully, this can be repaired with an Intelligence (Engineering) check and recovered in the same way as one would repair hit points.
+
+### Augment 
+An augment weapon uses your unarmed strike damage
+dice. An unarmed strike can only benefit from one augment
+weapon per hit. By using an augment weapon, you
+are still counted as being unarmed.
+
+### Auto / Auto-Heavy
+Auto weapons can fire several rounds with each attack.
+This is used with area effects and when increasing damage
+against specific targets. A weapon with an auto property
+need not employ that property, though some abilities require
+it. Auto weapons are broken up into two subcategories,
+auto and auto-heavy.
+
+Auto weapons can fire in single-shot mode or in 5-
+round bursts (called an autofire attack). In autofire mode, use
+the alternate damage value listed on the weapon table.
+
+Auto-Heavy can fire in single-shot mode or in aggressive 10-round bursts
+(also called an autofire attack). In single-shot mode, the
+weapon uses its normal damage die. In autofire mode, use
+the alternate damage value listed on the weapon table.
+
+All auto or auto-heavy weapons also have the burst fire
+property (thus, it is not listed on the table). When making a
+burst fire attack with a weapon with the auto property, you
+use ten rounds of ammunition, but do not use the improved
+damage die. With the heavy-auto property, you use
+ten rounds of ammunition, and the improved damage die.
+
+**Burst-Fire.** Burst-fire allows the use of a burst fire attack.
+A burst-fire weapon will always have either the auto
+or auto-heavy property (and as such, the burst fire property
+is not listed on the table). A burst-fire attack sprays a 10-
+foot-cube area within normal range with ten rounds of ammunition.
+Each creature in the area must succeed on a
+Dexterity saving throw or take the weapon's normal damage.
+The DC of burst fire attacks is either 15 or is equal to
+8 + your Dexterity modifier + your proficiency bonus if
+proficient (which ever is higher).
+
+### Breech 
+This property pertains to a weapon with neither a clip nor a
+magazine. It is either a weapon with a single-shot charge,
+or it is a firearm that can only be loaded one round at a
+time. With an action and/or a bonus action (the character’s
+choice), one shot is reloaded in the weapon. Like magazine/
+clip-based weapons, there is a maximum number of
+shots you can load. If a character has additional actions in a
+turn, these can be used to load as well.
+
+### Explosive (EXP)
+Explosives have an area of effect at the point of impact of 5
+feet or more. Additionally, if an explosive's area of effect is
+impeded by indestructible terrain (like in a dungeon corridor),
+the explosion carries over to unaffected areas. For
+every 5 feet impeded by indestructible terrain, the area of
+effect shifts over to occupy the same area. If both sides of
+an explosion are occupied by indestructible terrain (like a
+narrow corridor), the blast carries up and down the corridor.
+This rule doesn't go into effect if the explosion can damage
+the obstructing terrain. The number listed next to the
+"Exp" entry indicates the size of the radius in feet. Unless
+otherwise stated, explosive attacks inflict bludgeoning
+damage.
+
+**Attacking with Explosives.** When using any weapon
+with an area of effect (but lacking the “direct” property),
+you don't make a ranged attack but rather establish a Dexterity
+saving throw DC that affected creatures must beat.
+The DC for the Dexterity saving throw equals 8 + your
+Dexterity modifier + your proficiency bonus (if proficient
+in the weapon you are using).
+
+### Direct
+Only certain weapons with the explosive (exp) property
+possess this. Instead of targeting an area, this weapon can
+make a direct attack on a creature. Use an action to make a
+“direct ranged attack” (this is a special attack and not an
+attack action); if successful, the target is automatically
+ground zero of the explosive attack and does not make a
+saving throw. Proceed with the explosive attack as usual,
+with the target’s position as the intended point.
+Additionally, if you hit the intended target with an explosive
+attack, use the indicated higher damage die. Creatures
+in the area of effect still make a Dexterity saving
+throw and suffer the normal damage die.
+If you miss the intended target by 3 or less on the attack
+roll, the impact point is within 5-feet of the target (an
+adjacent square, DM choice). If you miss by more than 3
+on the attack roll, the impact point falls 10 feet away (or 2
+squares away, DM Choice). If you roll a natural 1, the impact
+point is 20 feet away (or 4 squares away).
+
+### Electronic Stacked Projectiles (ESP)
+No longer are bullets loaded from an external magazine
+and launched via a firing pin. Now they are loaded directly
+into the barrel, separated only by a propellant. The concept
+dates back to traditional fireworks, except the stacked projectile
+weapon does not need to fire its entire payload
+when ignited. Electrical pulses launch the bullets in the
+proper order. Misfires are pushed out by the next round,
+preventing backfire. This removes the need for a magazine,
+a firing pin, or for that matter, any moving parts at all.
+The greatest advantage of this technology is a phenomenal
+firing rate, capable of discharging rounds literally as a
+stream of bullets.
+
+ESP weapons have both the auto and auto-heavy property.
+You can only have one in effect at a time and can
+switch between them as a free action.
+
+### Feed
+Also called a belt-driven weapon, this involves ammunition
+being fed into a firearm externally from an external supply.
+Older variations involved feed strips or disintegrating belts,
+while later models employ a hybrid mechanism to load
+bullets without the belt being fed through a machine. An
+energy weapon with the feed property involves a complicated
+connection/disconnection procedure to power-up,
+including the time it takes for the energy cell to recharge a
+capacitor.
+
+Feed weapons often possess massive round capacities
+but suffer from a prolonged reloading time. Reloading a
+feed weapon takes one minute unless stated otherwise in
+the weapon description.
+
+### Grenade 
+Grenades use their own form of attack depending on the
+specific grenade.
+
+### Guided 
+These weapons assist in aiming after being fired and can
+even make a secondary attack if the first one misses.
+As many times a day as your attack attribute bonus, you
+can either have advantage on the attack roll or miss the
+initial attack and make a second attack as a free action at
+the beginning of your next turn using that same round of
+ammunition (or rocket).
+
+### Laser 
+Any condensed, well-defined beam of light or heat can be
+considered a laser. In history, the initial weapons concentrated
+radiation to a focal point, burning the target with
+intense heat; such beams were usually invisible, which is
+useful for stealth but less so for accuracy. Later developments
+increased the size, damage potential, and visibility
+of these beams. Often, lasers are confused with pulse plasma
+weapons. The largest difference is that lasers cut while
+plasma splashes. Laser weapons give away their firer’s position
+but deliver devastating damage few can resist. They
+can also track targets easier with subsequent damage.
+There are laser pistols, rifles, and thumper cannons.
+Laser weapons inflict force damage. If you hit with a
+laser, you gain a +1 bonus to your next attack roll against
+the same target. This is lost if you don’t fire at the same
+target or if you miss. If you attack an obstruction or inanimate
+object, you inflict additional damage equal to half the
+initial damage inflicted. Lasers are very rare items.
+
+**Focused Beam (6th level).** This weapon gains the Armor
+Piercing property.
+
+**Goggles Do Nothing (8th level).** If you roll a natural 20,
+the target is blinded until the beginning of your next turn.
+
+### Magnetic 
+The specific process of accelerating metal shells using
+magnetism is complicated, with coil-based and rail-based
+technology launching shells using different means.
+If you kill a creature, the shell continues on a straight
+path from the weapon, making a single free attack on one
+creature in direct line of effect within the weapon’s range.
+Magnetic weapons are very rare items.
+
+**Gauss (6th level).** This weapon gains the Armor Piercing
+property.
+
+**Vector Force (6th level).** If you roll a natural 20 with a
+magnetic weapon, add one additional damage die (after
+doubling the basic dice).
+
+**Power.** Magnetic weapons have a magazine but require
+power from a power cell to operate the magnetic acceleration
+(H for heavy and super-heavy weapons, M for all others).
+One is included with the weapon.
+
+### Nuclear 
+These are directed energy weapons similar to plasma and
+laser guns. Where a laser inflicts condensed radiation and
+plasma inflicts severe heat, weapons with the nuclear property
+inflict damage via a high-energy beam of atoms. Upon
+impact, they disrupt the molecular structure of the target.
+Tissue damage from radiation is a common side effect.
+This technology has been dubbed a "dirty solution," as it
+frequently emerges before the advancement of highpowered
+lasers and plasma weapons. In other circles, these
+devices have been called particle accelerators. Nuclear
+weapons are rare items.
+Nuclear weapons inflict radiant damage and also deal
+additional damage to creatures vulnerable to necrotic as if
+they dealt that damage type.
+
+**Fission (6th level).** This weapon gains the Armor Piercing
+property.
+
+**Accelerator (8th level).** If you hit with a nuclear weapon,
+every subsequent hit on the same target gains a +1 bonus
+to damage. This is cumulative up to half the character’s
+level and is lost if you don’t hit that same target before the
+end of your next turn.
+
+**Radiation (8th level).** If you roll a natural 20, the target
+is poisoned until the beginning of your next turn.
+
+### Organic
+One feature of all bioweapons is their regenerative ammo.
+Incapable of being reloaded, ammo is regenerated during
+combat or a short or long rest (the weapons either siphon
+energy from its user or ingest surrounding resources). If
+you run out of ammunition during combat, you must finish
+a short or long rest before being able to use the weapon
+again.
+
+### Pincher 
+These weapons deliver an electromagnetic pulse that disrupts
+any item that requires a battery or an electric current
+to operate. Pincher weapons are rare items
+Pincher weapons inflict lightning damage.
+
+**Disruption (6th level).** Once you hit a target, all functions
+of power cell-operated technology on the target stops
+working until the end of your next turn.
+
+**High Voltage (6th level).** This weapon gains the Armor
+Piercing property.
+
+**Jolt to the System (8th level).** If you roll a natural 20 on
+the attack roll and the target is not immune or resistant to
+lightning damage, the target has disadvantage on ability
+checks and attack rolls until the beginning of your next
+turn.
+
+### Plasma
+Any weapon employing ionized gas is considered a plasma
+weapon. A plasma weapon fires a toroid of superheated gas
+inside a magneto-hydrodynamic bubble that is then accelerated
+from the barrel in the same way a railgun fires its
+iron-core shell. The bubble remains stable for a significant
+time, or until it strikes its target, at which point the bubble
+is dispersed and delivers its energetic payload as a cloud of
+intense heat. There are plasma pistols, rifles, and cannons.
+Plasma weapons inflict fire damage. Plasma weapons
+are very rare items.
+
+**Bottle Cohesion (6th level).** This weapon gains the Armor
+Piercing property.
+
+**Directed Energy (8th level).** On a non-critical hit, roll
+one damage dice twice and take the higher result. On a
+natural 20, roll all damage dice twice and take the higher
+result.
+
+### Reload
+This property pertains to a magazine- or clip-fed weapon. A
+magazine or clip carries a certain number of shots before
+requiring a reload. A magazine may also be a power cell with a
+set number of charges. Note that several melee weapons
+may also require a power cell—these same rules apply.
+Refer to officially licensed material for the rules on _reload_.
+
+### Shotgun
+Shotguns impact with tremendous force at close range, but
+this stopping power diminishes rapidly further out. Shotguns
+do +3 damage if fired at targets within 10 feet. Beyond
+normal range, they inflict half damage.
+
+**Point-Blank (5th level).** If you roll a natural 20, the target
+is knocked prone.
+
+### Sniper
+These weapons contain advanced targeting systems for
+long-range fire. These include tracking systems and
+scopes.
+
+Sniper weapons list a bonus. If you are proficient with
+the weapon, you can use an action or bonus action to aim,
+gaining the bonus on your following ranged attack with the
+weapon against a creature 25 feet away or further. The bonus
+is lost if you move or are moved. You also lose the bonus
+after making a ranged attack with the weapon 
+(whether you hit or not). This bonus is cumulative for up to two actions.
+
+### Sonic
+The first sonic weapon was no more than a simple high-powered
+oscillating pain siren generating 175-decibel (dB)
+acoustic waves in all directions. Newer sonic weapons utilize
+high-frequency ultrasound to carry the painful audio
+waves in a straight, focused path. This technology offers
+an increased range with no adverse side effects for the firer. In
+practical uses, the sonic weapon may be downgraded to
+transmit a normal voice across 10x its range increment to
+any other target without fear of anyone else overhearing
+unless they are inline. Sonic weapons are rare items.
+Sonic weapons inflict thunder and bludgeoning damage.
+
+**Thunder (6th level).** This weapon gains the Armor
+Piercing property.
+
+**Rumble (8th level).** If you roll a natural 20, the target is
+deafened for one minute.
+
+### Undermount
+This property is a modification where a smaller weapon is
+attached under the barrel of an existing weapon. You can
+switch to an undermounted weapon instantly, and it occupies
+the same space as the weapon it is attached to. When
+you purchase a weapon with the undermount property,
+establish if it is being purchased as a standard weapon or an
+undermount, and if the latter, which weapon it is being
+mounted to. You can only attach an undermount to a weapon
+one size larger (one-handed small arm > two-handed
+small arm > heavy weapon > super heavy weapon). A onehanded
+or two-handed melee weapon counts as a onehanded
+small arm and a two-handed small arm respectfully.
+
+# Ammunition 
+Unlike arrows or bolts, bullets that miss cannot be recovered
+and used again (although the casings and points can
+sometimes be scavenged and recycled, all but the most
+basic chemical projectiles require a factory to do this). Prices
+listed are for the quantities indicated next to the entry.
+Each quantity listed weighs 0.25 lb., except for flame tanks
+(5 lb.) and rockets (2 lb.).
+
+**Note.** All characters gain two full magazines, clips, or
+cells for weapons when they purchase them. The only exceptions
+are air dart rifles and grenade launchers (which are
+sold without ammunition).
+***
+
+| Ammunition Type  | QTY |      Damage Application | Cost |
+| ------------- | ------------- |------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |  Content Cell  |
+| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |
+
+## Alternate Ammunitions 
+Certain weapons can have their standard ammunition altered
+with a more advanced substitute. Some variants deliver
+more damage while others fill a specific purpose
+against an enemy. Some ammunition can only be used
+with particular ammo types.
+You cannot mix alternate ammunition types in the same
+clip/magazine. Thus, you can only use a kind of alternative
+ammunition property per turn unless you attack with multiple
+weapons.
+
+### Armor Piercing 
+A weapon with AP rounds gains the AP property.
+**Use.** Caseless rounds, ESP bullets, gauss iron
+flechettes, sabot SPPs, traditional bullets, heavy shells.
+
+### Rubber
+Large and larger targets suffer neither damage nor any effect.
+Medium and smaller targets suffer 1 hit point of damage
+(which cannot be modified) and have disadvantage on
+attack rolls until the start of your next turn. A natural 20
+causes the target to be stunned until the start of your next
+turn.
+
+**Use.** Caseless rounds, ESP bullets, sabot SPPs, shotgun
+shells, traditional bullets.
+
+**Requirement.** Non-auto or non-auto-heavy.
+
+### Tracer 
+If you suffer disadvantage from firing at a target at long
+range and miss with your attack, on your next attack, you
+no longer suffer disadvantage. You also suffer -1 damage on
+each damage die.
+
+**Use.** Caseless rounds, ESP bullets, gauss iron
+flechettes, sabot SPPs, traditional bullets.
+
+**Requirement.** Auto or auto-heavy weapons only.
+
+### Unusual Ammo
+Certain types of foes may be vulnerable to certain materials. As
+long as those materials can be placed into a bullet, they can
+convey their properties to the target. The cost of the round
+will depend on the rarity of the material. This can include
+cold iron, fae iron, silver, or adamantine.
+**Use.** Varies depending on the substance.
+
+### Injections 
+Injections are an affliction and act similar to poison, only
+with injections, the target cannot avoid the initial effect.
+Injections can be delivered manually with a melee attack
+or via an air dart gun. Instead of inflicting damage, you
+impose the injection's effect. For every size category over
+Medium, you require one additional hit of the same injection
+before activating the effects. If you hit the same target
+again with the same injection before the effect wears off, 
+the target automatically fails its next saving throw against the effect. 
+Injections do not work on undead or incorporeal creatures. 
+A missed attack with an injector does not destroy the injection, and it can be recovered.
+
+**Detonator.** This injection introduces nanites into a subject
+that are programmed to activate based on parameters
+you set before injection. As a reaction to a condition you
+determine, the target takes 12 damage.
+
+**Fear.** This batch of psychotropics will make the victim
+think everyone around him is a demon…unless the victim
+itself is a demon, in which case, it may see angels. A creature
+hit is frightened. At the beginning of its turn, the target
+can make a DC 13 Constitution saving throw. It must
+pass two consecutive saving throws to recover from this
+effect.
+
+**Narcosynthesis.** Truth serum, multiplied by fifty. For
+one hour, the target must make a DC 20 Constitution saving
+throw each time it attempts a Charisma (Deception)
+check or have disadvantage on the check.
+
+**Open Mind.** This injection is a concoction of barbiturates,
+amphetamines, and LSD. When injected, the target
+becomes extremely susceptible to suggestion. A creature
+hit is charmed. At the beginning of its turn, the target can
+make a DC 13 Constitution saving throw. It must pass two
+consecutive saving throws to recover from this effect.
+
+**Pain.** This injection does not inflict pain, but rather
+hypersensitizes the dermal nerve network, making a creature
+feel all sensations with uncomfortable intensity. Each
+time a hit target takes damage, it suffers an additional 1d4
+damage. This is not affected by a critical hit. At the beginning
+of its turn, the target can make a DC 13 Constitution
+saving throw. It must pass two consecutive saving throws
+to recover from this effect.
+
+**Paralysis.** This broad-spectrum mélange of neuromuscular-
+blocking drugs can inflict nearly instant paralysis in a
+target. A creature hit is paralyzed. At the beginning of its
+turn, the target can make a DC 13 Constitution saving
+throw. It must pass two consecutive saving throws to recover
+from this effect.
+
+**Sleep.** This heavy dose of diazepam and various opioids
+might actually kill a horse. A hit creature must make DC
+13 Constitution saving throw or fall unconscious. If hit
+again with the same injection within 1 minute, the saving
+throw must be repeated with a +3 increase to the DC
+(cumulative to max DC 22). The target remains unconscious
+for five minutes or until the sleeper takes damage or
+someone uses an action to shake or slap the sleeper awake.
+
+**Slow.** This strange medley of drugs causes muscle relaxation
+by depressing the central nervous system. A hit
+creature has its speed reduced by half. It also suffers disadvantage
+on Dexterity ability checks and saving throws. At
+the beginning of its turn, the target can make a DC 13
+Constitution saving throw. It must pass two consecutive
+saving throws to recover from this effect.
+
