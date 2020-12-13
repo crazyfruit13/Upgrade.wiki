@@ -1404,7 +1404,7 @@ out the window.
 ***
 
 | Armor  | Cost | Hard |   Immune | Strong | Weak | Useless | Drawback
-| ------------- | ------------- |------------- | ------------- |  ------------- |------------- | ------------- |
+| ------------- | ------------- |------------- | ------------- |  ------------- |------------- | ------------- | ------------- |
 | **`Light Armor`**  | - | -  |  -  | -  | -  | -  | -  |
 | Textile  | 20¤  | 2  |  - | -  | Piercing, Fire  |  Lightning  | Head exposed  |
 | Ballistics Armor  | 60¤  |  3  |  -  | Slashing  |  -  | - |
@@ -1737,7 +1737,7 @@ and recovers from any disease or poison.
 -Aluminum case 40 lb large 10 lb 190¤
  A travel case is a reinforced metal box with foam inserts. Wing-style clamps keep it from opening accidentally. Can carry 40 pounds of gear.
 
--Aluminum case 75 lb large 15 lb $250
+-Aluminum case 75 lb large 15 lb 250¤
  A travel case is a reinforced metal box with foam inserts. Wing-style clamps keep it from opening accidentally. Can carry 75 pounds of gear.
 
 -Briefcase medium 2 lb 60¤
