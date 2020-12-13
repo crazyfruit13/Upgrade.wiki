@@ -547,9 +547,9 @@ the alternate damage value listed on the weapon table.
 All auto or auto-heavy weapons also have the burst fire
 property (thus, it is not listed on the table). When making a
 burst fire attack with a weapon with the auto property, you
-use ten rounds of ammunition, but do not use the improved
-damage die. With the heavy-auto property, you use
-ten rounds of ammunition, and the improved damage die.
+use ten rounds of ammunition, and use the auto damage die. 
+With the heavy-auto property, you use
+ten rounds of ammunition and the weapon's normal damage die.
 
 **Burst-Fire.** Burst-fire allows the use of a burst fire attack.
 A burst-fire weapon will always have either the auto
