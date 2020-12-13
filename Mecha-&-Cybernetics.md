@@ -1,3 +1,7 @@
+# SOMEWHERE IN MEMENTOS...
+
+***
+
 _$ grep "4792" /var/log/auth.log_
 
 Accepted password for Damien.Knight from 10.0.2.2 port 4792 ssh2_
