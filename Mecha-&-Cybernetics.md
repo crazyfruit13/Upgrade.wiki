@@ -53,7 +53,7 @@ _rm FATHER_SEC_PATCH_8.2_
 
 _280 file successfully deleted_
 
-_mget *.*_
+_mget ✦.✦_
 
 _local: file remote: [Cybernetics], [Project_Mammoth], [Government_Contracts], [AtlasSpace], [V.13_S&D_Tactical Support], [TALON_v.3.1], [MQ-15]_
 
