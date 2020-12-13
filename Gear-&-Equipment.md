@@ -540,7 +540,7 @@ In autofire mode, use the alternate damage value listed on the weapon table, and
 Auto-Heavy can fire in single-shot mode or in aggressive 10-round bursts
 (also called an autofire attack). In single-shot mode, the
 weapon uses its normal damage die. In autofire mode, use
-the alternate damage value listed on the weapon table.
+the alternate damage value listed on the weapon table, and add an additional damage die.
 
 All auto or auto-heavy weapons also have the burst fire
 property (thus, it is not listed on the table). When making a
