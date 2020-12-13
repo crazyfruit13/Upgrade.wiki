@@ -1,11 +1,14 @@
 _$ grep "4792" /var/log/auth.log
+
 Accepted password for Damien.Knight from 10.0.2.2 port 4792 ssh2
+
 sshd[12545]: reverse mapping checking getaddrinfo for 10.0.2.2.commspeed.net [10.0.2.2] failed - POSSIBLE BREAK-IN ATTEMPT!
+
 sshd[12545]: Received disconnect from 10.0.2.2: 11: Authentication Failure: Please Contact Your Department's System Administrator. [preauth]_
 
 **// [???] How... unexpected. Perhaps Mr. Knight has a knack for security after all... Let's see if he forgot to lock his back door...**
 
-_openvpn --config client.ovpn --auth-user-pass --auth-retry interact
+_openvpn -config client.ovpn -auth-user-pass -auth-retry interact
 $ ftp FATHER@LOCALHOST
 Status: Connecting to 10.0.2.2 port 21
 Status: Please Authenticate: " or ""="
