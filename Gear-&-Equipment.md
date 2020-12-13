@@ -535,9 +535,7 @@ auto and auto-heavy.
 
 Auto weapons can fire in single-shot mode or in 5-
 round bursts (called an autofire attack).
-In autofire mode, use the alternate damage value listed on the weapon table.  
-When firing in auto mode, make one attack roll for every round fired with a -3 to-hit penalty. 
-For each hit, roll the damage die found on the weapon table instead of the weapon's normal damage die.
+In autofire mode, use the alternate damage value listed on the weapon table, and add an additional damage die.  
 
 Auto-Heavy can fire in single-shot mode or in aggressive 10-round bursts
 (also called an autofire attack). In single-shot mode, the
