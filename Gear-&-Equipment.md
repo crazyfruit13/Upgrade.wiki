@@ -180,16 +180,16 @@ _weapon. It can no longer be used by Medium-sized users._
 
 | Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
 | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
-| Crankgun | 500 ¤ | 2D8 piercing  |  100/400  | 75 lb.  | 0 | Auto-heavy (Special), heavy, feed (200 shots)  |
-| Grappling Hook  | 300 ¤ |  1d10 special*  |  100/600 | 50 lb.  | 1  | Loading, undermount  |
-| Net Gun  | 300 ¤ |  Special*  |  25/100 | 10 lb.  | 1  | Loading, heavy, undermount  |
-| Medium Machine Gun | 300 ¤ |  2d8 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (300 shots)  |
-| Machine light cannon | 300 ¤ |  2d10 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (180 shots)  |
-| Rocket launcher | 450 ¤ |  6d6 piercing |  200/800 | 20 lb.  | 1  | AP, direct (8d6+6), exp (5 ft.), heavy, loading, undermount  |
-| Machine light cannon | 300 ¤ |  2d10 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (180 shots)  |
-| Rotary cannon | 500 ¤ |  3d6 piercing  |  100/400 | 65 lb.  | 1  | Auto-heavy (Special), heavy, feed (400 shots)  |
-| Flamethrower | 1,000 ¤ |  2d6 fire  |  Special* | 20 lb.  | 1  | Heavy, reload (10 shots), undermount  |
-| Acid Thrower (Bio)| 1,000 ¤ |  2d6 acid  |  Special* | 20 lb.  | 1  | Heavy, organic (5 shots)  |
+| Crankgun | 500¤ | 2D8 piercing  |  100/400  | 75 lb.  | 0 | Auto-heavy (Special), heavy, feed (200 shots)  |
+| Grappling Hook  | 300¤ |  1d10 special*  |  100/600 | 50 lb.  | 1  | Loading, undermount  |
+| Net Gun  | 300¤ |  Special*  |  25/100 | 10 lb.  | 1  | Loading, heavy, undermount  |
+| Medium Machine Gun | 300¤ |  2d8 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (300 shots)  |
+| Machine light cannon | 300¤ |  2d10 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (180 shots)  |
+| Rocket launcher | 450¤ |  6d6 piercing |  200/800 | 20 lb.  | 1  | AP, direct (8d6+6), exp (5 ft.), heavy, loading, undermount  |
+| Machine light cannon | 300¤ |  2d10 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (180 shots)  |
+| Rotary cannon | 500¤ |  3d6 piercing  |  100/400 | 65 lb.  | 1  | Auto-heavy (Special), heavy, feed (400 shots)  |
+| Flamethrower | 1,000¤ |  2d6 fire  |  Special* | 20 lb.  | 1  | Heavy, reload (10 shots), undermount  |
+| Acid Thrower (Bio)| 1,000¤ |  2d6 acid  |  Special* | 20 lb.  | 1  | Heavy, organic (5 shots)  |
 
 **Crankgun.** A primitive variation of the rotary cannon, the crank requires
 physical strength on behalf of the user to spin the
@@ -286,7 +286,7 @@ bonus to grapple checks. Its DC is based on its
 type (one-handed—16; two-handed—18; heavy—20; super
 heavy—22).
 
-**Pull.** As a bonus action, you can cause the grappling
+> **Pull.** As a bonus action, you can cause the grappling
 hook to retract at a speed of 50 feet. A mobile grappled
 target is pulled toward you if it is smaller than your size;
 you are pulled toward it if it is larger; if you are of equal
@@ -296,7 +296,7 @@ Length. The length of cable depends on the type of
 weapon (one-handed—100 ft.; two-handed—300 ft.;
 heavy—600 ft.; super heavy—1,200).
 
-**Rotary Cannon**
+**Rotary Cannon.**
 This gun is a modern rendition of the weapon once
 called the “Gatling gun,” a relatively
 simple design with an electronically controlled crank for rotating numerous barrels.
