@@ -717,10 +717,188 @@ space as the grenade when it detonates). This does not
 apply to “direct” attacks (as they have their own damage
 die boost).
 
-| Weapon  | Cost |   Damage | EXP | WT. | TL | Properties |
-| ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
-| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Weapon  | Cost |  Damage | Type | EXP | WT. | Symp | Detonator |
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- | ------------- |
+| **`Grenades`**  | - | -  |  -  | -  | -  | -  |
+| Fragmentation  | 25¤  | 2D8 | Physical | 10 ft. | 1/2 lb.  | No  | Detonator | 
+| Concussion  | 10¤  | 2D6 | Physical | 5 ft. | 1/2 lb.  | No  | Detonator |
+| EMP  | 100¤  |  None |  None  | 15 ft.  | 1/2 lb.  | No  | Detonator  |
+| Flashbang  | 25¤ |  Special* |  Special* | 10 ft.  | 1/2 lb.  | No  | Detonator  |
+| Gravity Well  | 200¤  |  - |  Special*  | 15 ft.  | 1/2 lb.  | No  | Detonator  |
+| White Phosphorus  | 150¤  |  2D8  |  Fire  | 15 ft.  | 1/2 lb.  | No  | Detonator  |
+| Smoke-Screen  | 10¤  |  None  |  None  | 20 ft.  | 1/2 lb.  | No  | Detonator  |
+| Nerve Toxin  | 250¤  |  4D8  |  Poison  | 15 ft.  | 1/2 lb.  | No  | Detonator  |
+| Riot Grenade  | 50¤  |  None  |  Poison  | 20 ft.  | 1/2 lb.  | No  | Detonator  |
+| HEAT  | 45¤  |  4D6  |  Physical  | 5 ft.  | 1/2 lb.  | No  | Detonator  |
+| Shockwave  | 100¤  |  4d4  |  Sonic  | 10 ft.  | 1/2 lb.  | No  | Detonator  |
+| **`Explosives`**  | - | -  |  -  | -  | -  | - |
+| Jet/Auto Fuel  | 50¤  | 2D8  |  Fire  | 5 ft.  | 1g.  | Yes  | Explosive  |
+| Composition Explosive  | 100¤  | 2D10  |  Physical  | 5 ft.  | 1 lb.  | Yes  | Detonator  |
+| Nitroglycerine | 5¤  | 2D6 |  Physical  | 5 ft.  | 1 lb.  | Yes  | Explosive/Ignition  |
+| Trinitrotoluene | 20¤  | 2D8 |  Physical  | 5 ft.  | 1 lb.  | Yes  | Explosive/Ignition |
+
+## Explosives and Grenade Types
+
+**Composition Explosive**
+This soft, malleable explosive
+is also commonly referred to as “plastic explosive” and is
+the standard explosive for breaching demolitions because
+of its ability to be formed into shaped charges. It can be
+cut, formed, wrapped, and combined with others of its
+type. Composition explosive is more expensive than conventional
+explosives but effective in its capacity. It is also
+extremely stable.
+    With a successful DC 10 Intelligence (Tinkers Tools or Demolitions)
+check, you can change the blast zone of the explosive from a 5-foot radius to a 10-foot cone. 
+You must determine which area the explosive is affecting when you set it, and
+once set, and your skill check rolled, you cannot alter the
+explosive pattern without starting over. 
+You cannot increase the area of a cone beyond 30 feet with additional explosives.
+
+**Concussion.** This light explosive uses air pressure as
+well as shrapnel to disrupt enemy lines. They are often
+employed as mines and in air bursts to break up dense collections
+of personnel. Targets with 10 hit points or less that
+fail the saving throw are killed.
+
+**EMP.** These don't inflict any damage, but instead, discharge
+an electromagnetic burst that disrupts electronics.
+When detonated, all technology that employs a cell stops
+functioning for 1d4 minutes. Vehicles suffer disadvantage
+on Dexterity checks for 1d4 minutes.
+
+**Flashbang**. Often simply referred to as a stun grenade, a
+flashbang reduces the combat effectiveness of opponents
+by confusing and disorientating them with a sudden blinding
+magnesium flash and a deafening blast. The grenade
+body doesn't actually fragment, so no shrapnel is dispersed.
+Targets that fail the save are blinded and deafened until
+the end of your next turn.
+
+**Frag (Fragmentation).** Frags are designed purely as an
+antipersonnel explosive by discharging dozens of plastic or
+steel flechettes blowing out along with fragments of the
+explosive's own shell. This deadly shrapnel shreds anything
+it touches (dealing bludgeoning, piercing, AND
+slashing damage).
+
+**Fuel, Auto / Jet.** Despite what movies will have you
+believe, it's not easy to set jet fuel ablaze. Standard automotive
+fuel doesn’t burn in liquid form, but fumes do, and
+the heat of a flame is more than enough to start the surface
+of a liquid slick evaporating. The blast radius is also on fire
+for 3d6 minutes. Any target moving into an affected area
+on its turn or any target beginning its turn in an affected
+area suffers the basic damage of the fuel.
+
+**Gravity Well.** This device, when thrown or deployed,
+upon contact with the ground or a wall, immediately roots
+itself, requiring a DC 25 Strength check to remove. It then
+creates a concentrated gravity source, pulling everything
+toward it. Each creature in range must make a DC 20
+Strength saving throw or be pulled toward the gravity well
+on a failure; it is then restrained for one minute. A target
+can repeat the same at the end of each of its turns. The
+pull effect only occurs at detonation; other targets can walk
+through the area of effect later without being affected. The
+gravity effect is so strong, all the targets pulled are piled
+atop and squeezed into the five-foot space (whenever possible).
+
+**H.E.A.T.** Or high-explosive anti-tank, HEAT can generate
+extreme temperature in a focused burst, compromising
+virtually any defense. When focused into a shaped
+charge, a HEAT weapon is the greatest threat to armored
+opponents. HEAT explosives have the AP property and
+also count as fire and radiant against targets resistant to
+those types.
+
+**Nerve Toxin.** A deadly and illegal weapon, this grenade
+expels a potent gaseous mixture blending a batrachotoxin
+and taipoxin and several other agents produce a deadly gas
+that causes complete paralysis of all muscles by stopping
+the release of acetylcholine. By blocking nerve pulses to
+the muscles, the subject dies from asphyxiation or heart
+failure. Nerve toxin grenades are a gas effect that only affects
+living creatures. After detonation, the area continues
+to affect any creature that starts its turn in or enters the
+target area for 1d4 minutes. After detonation, the nerve
+toxin grenade fills a 10-foot cube, expanding to 20 feet at
+the top of the next round and 30 feet on the round after
+that. Targets are poisoned and suffer 2d6 damage each
+turn. At the beginning of its turn, the target can make a
+DC 15 Constitution saving throw. It must pass two consecutive
+saving throws to recover from this effect.
+
+**Nitroglycerine.** One of the oldest explosives, nitro is no
+longer actively used due to its instability. Nitroglycerine
+will always detonate if caught in the blast radius of another
+explosive, if dropped from a height of more than 5 feet, or
+if ignited.
+
+**Riot Grenade.** Riot grenades are used usually to disperse
+crowds and disorientate attackers. The grenade
+doesn't explode but instead opens valves, releasing compressed
+tear gas. In addition to creating an obscuring field
+of smoke, the gas causes skin and eye irritation on contact,
+throat and nose irritation if inhaled. Riot grenades are a gas
+effect that only affects living creatures. After detonation,
+the area continues to affect any creature that starts its turn
+in or enters the target area for 1d4 minutes. After detonation,
+the riot grenade fills a 10-foot cube, expanding to 20
+feet at the top of the next round and 30 feet on the round
+after that. Targets are poisoned, and their speed is halved.
+At the beginning of its turn, the target can make a DC 15
+Constitution saving throw. It must pass 2 consecutive saving
+throws to recover from this effect.
+
+**Shockwave.** When detonated, the shockwave sends out
+a massive sonic blast. Each target Large or smaller is
+pushed to the edge of the blast range plus 10 additional
+feet. If hitting an obstruction, the target and the obstruction
+suffer damage equal to half the distance moved. Affected
+targets must also make a DC 15 Constitution saving
+throw or be deafened for one minute.
+
+**TNT (Trinitrotoluene).** TNT is the standard explosive
+to which all others are compared. Although not employed
+in modern industry or military applications, it is still prevalent
+in black market circles and in civilian use (e.g. mining).
+Unlike moldable explosive, TNT can accidentally
+detonate if caught in the blast of another explosion.
+
+**Smoke Grenades**
+There are two types of smoke grenades: screening grenades,
+signal grenades, and white phosphorous grenades.
+Most smoke grenades are employed as signaling devices,
+though they can also be used to screen unit movements,
+conceal advancement and hinder enemy fire. Screening grenades
+expel either a hexachloroethane/zinc (HC) mixture
+that is also an irritant or a terephthalic acid mixture (TA),
+which is harmless. The white phosphorus grenade is a
+smoke grenade with an explosive burst. Rather than burning
+to make smoke, the phosphorus ignites in the air after
+spreading. The brilliant yellow flame produces phosphorus
+pentoxide, the smoke, as a by-product. The intense heat
+allows the grenade to double as an antipersonnel weapon.
+The heat is devastating in close quarters.
+
+**Screening Special Rule.**
+After detonation, the smoke
+grenade fills a 20-foot cube, expanding to 30 feet at the top
+of the next round and 40 feet on the round after that. The
+smoke obscures all sight, including dark/night vision. Everyone
+inside or on opposite sides of the smoke from an attack
+are granted three-quarters cover. Smoke grenades last
+for 1d4 minutes. Wind can disperse the smoke as well.
+
+**White Phosphorus Special Rules.**
+This grenade has the same effect as the screening grenade,
+except it also deals fire damage to targets inside. 
+Targets entering or passing through the affected area automatically suffer damage
+without a saving throw (saving throws are only for the initial
+impact). White Phosphorus damage cannot be increased
+by direct fire, ground zero, impact square, or a critical
+hit.
 
 # WEAPON PROPERTIES 
 
