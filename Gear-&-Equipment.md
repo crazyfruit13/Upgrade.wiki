@@ -326,12 +326,54 @@ using.
 | Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
 | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
 | Air dart pistol | 150¤  | Special*  | 20/100 | 4 lb.  | 1  | Light, loading (special), undermount |
-| Break-action shot pistol  | 300¤  |  1d10 piercing  |  25/50  | 3 lb.  | 0 | Breech (2 shots), shotgun, undermount  |
+| Revolver | 150¤  | 1d10 piercing  | 50/100 | 2 lb.  | 0  | Breech (6 shots), light |
+| Break-action shot pistol  | 300¤  |  1d12 piercing  |  25/50  | 3 lb.  | 0 | Breech (2 shots), shotgun, undermount  |
 | Capsicum spray | 55¤  |  Special*  |  10/40  | 2 lb.  | 1 | Breach (Special), Light  |
 | Caseless pistol | 500¤  |  1d8 piercing  |  50/250  | 2 lb.  | 1 | Light, reload (16 shots)  |
 | Electroshock gun| 450¤  |  Special*  |  10  | 3 lb.  | 1 | Light, reload (2-M)  |
 | Grappling Hook  | 50¤ |  1d6 special*  |  25/100 | 2 lb.  | 1  | Loading, undermount  |
-| High-calibre autoloader  | 250¤ |  1d8 piercing  |  40/160 | 2 lb.  | 1  | Reload (8 shots)  |
+| High-calibre autoloader  | 250¤ |  3d4 piercing  |  40/160 | 2 lb.  | 1  | Reload (8 shots)  |
+| Low-calibre autoloader  | 150¤ |  2d4 piercing  |  40/160 | 2 lb.  | 1  | light, Reload (16 shots)  |
+| Light machine gun | 500¤ |  1d8 piercing  |  50/250 | 4 lb.  | 1  | Auto (1d6), light, reload (40 shots)  |
+| One-handed grenade launcher | 300¤ |  Varies  |  50/200 | 8 lb.  | 1  | Grenade, loading, undermount  |
+
+**Air dart pistol**
+The air dart pistol resembles a standard pistol, 
+except it fires a small needle via an air compressor.
+The needle inflicts no damage but can deliver any number of medical injections.
+You choose which injections to employ from your inventory before making the attack.
+> **Ammunition.** This weapon
+employs injections.
+
+**Capsicum Spray**
+This item employs a chemical irritant like capsaicin
+(common in some fruits, plants, and most chilies), also
+known as a lachrymatory agent. When a target is struck, a
+sticky, waxy, colorless, and odorless liquid adheres to the
+skin. The spray contains almost pure capsaicin, with a Scoville
+rating of more than 10,000,000 – double the intensity
+of pepper spray.
+    If struck, the target must make a DC 15 Constitution
+saving throw or be poisoned for 2d4 rounds. If the target gets a natural 1, 
+they also take 1d6 fire damage each round until they make DC 15 Constitution saving throw.
+Larger creatures gain a bonus to the save as follows (+2 Large, +4 Huge; larger
+than Huge creatures are immune).
+Capsicum spray is a single-use item and cannot be reloaded.
+
+**Electroshock Gun**
+This wand-shaped device fires air-compressed barbed darts
+attached to coils towards a target. Upon impact, the coils
+conduct a massive electrical current, disrupting superficial
+muscle functions. The darts can penetrate enough to attach
+to anything and are magnetic. The electrical pulse
+does not need to penetrate skin to be effective.
+Upon impact, the target must make a DC 15 Constitution
+save or be paralyzed for 2d4 rounds. Larger creatures
+gain a bonus to the save as follows (+2 Large, +4
+Huge; larger than Huge creatures are immune).
+> **Firing Rate.** Tension springs recoil the darts back to the
+gun as a free action. However, it cannot fire again for one
+minute (10 rounds) as its capacitor needs to charge.
 
 ### Small Arms, Two-Handed
 These are larger, slightly clumsier weapons usually preferred
