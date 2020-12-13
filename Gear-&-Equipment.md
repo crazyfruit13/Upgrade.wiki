@@ -1644,7 +1644,7 @@ scope that can be fitted to any two-handed small arm or
 heavy weapon without an auto, blast, auto-heavy, or sonic
 property. It cannot be used with specialty weapons. Attaching
 the targeting scope gives the weapon the sniper (+1)
-property. **Costs: 100¤ **
+property. **Costs: 100¤**
 
 **Scope, Electro-Thermal/Magnetic.** An enhanced digital
 targeting scope, the ETM system can see past barricades,
@@ -1748,8 +1748,8 @@ simply buy a certain value of miscellaneous parts. Widgets
 count against the total treasure awarded. The weight of the
 widgets in the bag depends on your level (as you get better
 at separating useful objects from junk); level 1-6, 1 lb. per
-$500; level 7-13, 1 lb. per $1000; level 14-20, 1 lb. per
-$100,000.
+500¤; level 7-13, 1 lb. per 1000¤; level 14-20, 1 lb. per
+100,000¤.
 
 **Nano-Healer**
 Beyond just patching holes, these nanobots
