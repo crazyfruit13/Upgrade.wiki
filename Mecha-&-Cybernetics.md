@@ -4,7 +4,7 @@
 
 _$ grep "4792" /var/log/auth.log_
 
-Accepted password for Damien.Knight from 10.0.2.2 port 4792 ssh2_
+_Accepted password for Damien.Knight from 10.0.2.2 port 4792 ssh2_
 
 _sshd[12545]: reverse mapping checking getaddrinfo for 10.0.2.2.commspeed.net [10.0.2.2] failed - POSSIBLE BREAK-IN ATTEMPT!_
 
