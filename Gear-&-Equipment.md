@@ -332,8 +332,8 @@ using.
 | Caseless pistol | 500¤  |  1d8 piercing  |  50/250  | 2 lb.  | 1 | Light, reload (16 shots)  |
 | Electroshock gun| 450¤  |  Special*  |  10  | 3 lb.  | 1 | Light, reload (2-M)  |
 | Grappling Hook  | 50¤ |  1d6 special*  |  25/100 | 2 lb.  | 1  | Loading, undermount  |
-| High-calibre autoloader  | 250¤ |  3d4 piercing  |  40/160 | 2 lb.  | 1  | Reload (8 shots)  |
-| Low-calibre autoloader  | 150¤ |  2d4 piercing  |  40/160 | 2 lb.  | 1  | light, Reload (16 shots)  |
+| High-caliber autoloader  | 250¤ |  3d4 piercing  |  40/160 | 2 lb.  | 1  | Reload (8 shots)  |
+| Low-caliber autoloader  | 150¤ |  2d4 piercing  |  40/160 | 2 lb.  | 1  | light, Reload (16 shots)  |
 | Machine pistol | 500¤ |  1d8 piercing  |  50/250 | 4 lb.  | 1  | Auto (1d6), light, reload (40 shots)  |
 | One-handed grenade launcher | 300¤ |  Varies  |  50/200 | 8 lb.  | 1  | Grenade, loading, undermount  |
 
