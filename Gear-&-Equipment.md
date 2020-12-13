@@ -1443,7 +1443,7 @@ out the window.
 | Aramid Combat Suit  | 200¤  | 5  |  - | Fire, slashing  |  Bludgeoning, lightning   |   -   | - |
 | Aramid Survival Suit  | 300¤  | 6  |  Poison | -  |  Lightning   |   -   | - |
 | **`Heavy Armor`**  | - | -  |  -  | -  | -  | -  | -  |
-| Flak Longcot  | 100¤  | 7  |  - | -  |  -   |   -   | Head exposed |
+| Flak Longcoat  | 100¤  | 7  |  - | -  |  -   |   -   | Head exposed |
 | Carbide Armor  | 250¤  | 7  |  - | Bludgeoning, fire, cold  |  -   |   -   | - |
 | Tactical Body Armor  | 300¤  | 8  |  - | -  |  -   |   -   | - |
 
