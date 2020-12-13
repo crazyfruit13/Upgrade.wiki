@@ -180,8 +180,129 @@ _weapon. It can no longer be used by Medium-sized users._
 
 | Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
 | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
-| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Crankgun | 500 ¤ | 2D8 piercing  |  100/400  | 75 lb.  | 0 | Auto-heavy (Special), heavy, feed (200 shots)  |
+| Grappling Hook  | 300 ¤ |  1d10 special*  |  100/600 | 50 lb.  | 1  | Loading, undermount  |
+| Net Gun  | 300 ¤ |  Special*  |  25/100 | 10 lb.  | 1  | Loading, heavy, undermount  |
+| Medium Machine Gun | 300 ¤ |  2d8 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (300 shots)  |
+| Machine light cannon | 300 ¤ |  2d10 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (180 shots)  |
+| Rocket launcher | 450 ¤ |  6d6 piercing |  200/800 | 20 lb.  | 1  | AP, direct (8d6+6), exp (5 ft.), heavy, loading, undermount  |
+| Machine light cannon | 300 ¤ |  2d10 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (180 shots)  |
+| Rotary cannon | 500 ¤ |  3d6 piercing  |  100/400 | 65 lb.  | 1  | Auto-heavy (Special), heavy, feed (400 shots)  |
+| Flamethrower | 1,000 ¤ |  2d6 fire  |  Special* | 20 lb.  | 1  | Heavy, reload (10 shots), undermount  |
+| Acid Thrower (Bio)| 1,000 ¤ |  2d6 acid  |  Special* | 20 lb.  | 1  | Heavy, organic (5 shots)  |
+
+**Crankgun.** A primitive variation of the rotary cannon, the crank requires
+physical strength on behalf of the user to spin the
+barrels, though the effect is similar. Although outdated and
+replaced quickly by the smaller rotary weapon, the
+crankgun still can find a place in primitive cultures or in
+locations where advanced technology is not easily accessible.
+
+The crankgun requires a Strength score of at least 13 to
+use. It has no single shot option. It always fires 10 shots per
+attack roll. It is also immune to any electromagnetic disruption.
+
+**Flamethrower** This weapon has shrunk in size over the years. 
+Though still two-handed, it no longer requires an unsafe pipe to an
+even more hazardous backpack. Modern flamethrowers
+keep their tank mounted under the weapon stock. The
+container is comprised of a relatively safe solid fuel. When
+combined with air, it reacts into expanding foam. 
+A small gateway can also be closed manually as a free action. 
+If a gateway closes while something is passing
+through it, the subject will be randomly
+displaced to one side or the other.
+Any inertia is sustained when passing through a gateway.
+If the target fell into a gateway on the floor and
+the target is restrained until the end of your next turn.
+battery compresses air in a separate chamber. The foam
+enters the final chamber and, when allowed to decompress,
+sprays out in liquid form. 
+
+A magnesium igniter at its barrel
+sends the superheated stream of flame to its target. Despite
+rumors and urban legends, neither older nor modern
+flamethrower tanks explode easily if ruptured or if a spark
+flicks nearby. If the weapon tank is ruptured, the foam
+would break and spray but not automatically ignite. Even
+older models would only burst like aerosol cans and not
+violently explode.
+
+When you attack with the flamethrower, you target a 20
+-foot cone emanating from you. The DC for the Dexterity
+saving throw equals 8 + your Dexterity modifier + your
+proficiency bonus (if proficient in the weapon). Making the
+save still inflicts half damage. Any target that failed the
+save against a flamethrower suffers half the inflicted damage
+again at the beginning of your next turn.
+
+**Acid Thrower.** When you attack with the acid thrower,
+you target a 20-foot cone emanating from you. The DC for
+the Dexterity saving throw equals 8 + your Dexterity modifier
++ your proficiency bonus (if proficient in the weapon).
+Making the save still inflicts half damage. Any target that
+failed the save against an acid thrower suffers half the inflicted
+damage again at the beginning of your next turn.
+
+**Grappling Hook**
+There is a grappling hook for every occasion, and coincidentally
+enough, every classification. The basic onehanded
+variety can lift one person, while the larger ones
+can lift a car. In a pinch, a grappling hook can also grab targets
+or knock them down.
+
+> **Grappling Rules** What a grappling hook can affect depends
+on its size. One-handed smaller arms affect Medium
+and smaller targets; two-handed small arms affect Large and smaller targets; heavy weapons can affect Huge and
+smaller targets; super heavy weapons can affect Gargantuan or smaller targets. A target larger than a weapon’s capacity
+has advantage to resist its effects, while a target one category below a weapon’s
+maximum capacity has disadvantage. Targeting a creature two size categories larger
+than a weapon’s capacity (or more) will result in a cable snapping the moment it is pulled. 
+A grappling hook may affect you instead of the target you are
+grappling, meaning you pull yourself to the target rather
+than it being pulled.
+For example, a two-handed small arm can target affect a
+single Huge target, but that target has advantage to resist
+the weapon’s effect. Targeting a single medium target, it
+has disadvantage to resist the weapon.
+
+> **Attack Type.** You can alter the grapple being used
+(attack decision) to affect how it attack targets.
+Piercing—If you hit, the target is grappled and impaled.
+If the target escapes, it is assumed to have
+cut the cable to torn out the grapple; these will
+need to be repaired before it can be used again.
+Bludgeoning—If you hit, and the target matches the
+size of the weapon, the target is knocked prone,
+and you do not grapple the target (that attack can
+still grapple something else, like a wall or a ledge).
+
+> **Grapple.** Whether it be a wall, a ledge, or a creature,
+you can attempt to grapple it with an action. A wall requires
+either a DC 10 Strength (Athletics) check or a DC 10 Dexterity (Acrobatics) check.
+Attacking a creature requires a grapple check employing standard grapple rules.
+You can use your ability or the hook’s; it adds your proficiency
+bonus to grapple checks. Its DC is based on its
+type (one-handed—16; two-handed—18; heavy—20; super
+heavy—22).
+
+**Pull.** As a bonus action, you can cause the grappling
+hook to retract at a speed of 50 feet. A mobile grappled
+target is pulled toward you if it is smaller than your size;
+you are pulled toward it if it is larger; if you are of equal
+sizes, you decide. An unwilling target may resist movement
+according to the standard grapple rules.
+Length. The length of cable depends on the type of
+weapon (one-handed—100 ft.; two-handed—300 ft.;
+heavy—600 ft.; super heavy—1,200).
+
+**Rotary Cannon**
+This gun is a modern rendition of the weapon once
+called the “Gatling gun,” a relatively
+simple design with an electronically controlled crank for rotating numerous barrels.
+The mechanism is simple but does not have the massive firing rate over more advanced models.
+The rotary cannon has no single shot option. 
+It always fires 10 shots per attack roll.
 
 ### Small Arms, One-Handed
 These single-handed firearms are renowned for their ease
