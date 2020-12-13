@@ -259,12 +259,7 @@ Not one but several implants across the body that replicates the
 effect of a gas mask without being required to wear one.
 **Property.** You gain resistance to poison as well as advantage to
 any saving throws against the poisoned condition. [Damien Knight commented: "Let's give these to Lower City, maybe they will stop asking for water clean subsidies."]
-
-**Flash Caps**
-Replacing your eyes, flash caps can still appear like your eyes, but a
-close inspection reveals their mechanical nature. They suppress
-radical changes in lighting, which could cause damage to one's
-eyes.
+.
 
 **Flashcaps**
 Replacing your eyes, flash caps can still appear like your eyes, but a
