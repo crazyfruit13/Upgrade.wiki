@@ -31,7 +31,8 @@ _250 Directory succesfully changed_
 _lcd /ATLAS/PROJECTS/_
 
 _ls -l_
----------------------
+
+______________________
 Cybernetics
 Project_Mammoth 
 Government_Contracts 
@@ -42,14 +43,15 @@ V.13_S&D_Tactical Support
 TALON_v.3.1
 MQ-15
 FATHER_SEC_PATCH_8.2
----------------------
+______________________
+
 _rm FATHER_SEC_PATCH_8.2_
 
 _280 file successfully deleted_
 
-_mget *.* _
+_mget *.*_
 
-_local: file remote: [Cybernetics], [Project_Mammoth], [Government_Contracts], [AtlasSpace], [V.13_S&D_Tactical Support], [TALON_v.3.1], [MQ-15] _
+_local: file remote: [Cybernetics], [Project_Mammoth], [Government_Contracts], [AtlasSpace], [V.13_S&D_Tactical Support], [TALON_v.3.1], [MQ-15]_
 
 _200 PORT command successful. Consider using PASV._
 
