@@ -487,15 +487,15 @@ energy (unless you want it to).
 | Fighting knife bayonet  | 25¤  |  1d6 piercing  |  2 lb.  | 0  | Finese, light, undermount  | 
 | Plug bayonet  | 10¤  |  1D4 piercing  |  1 lb.  | 0  | Finese, light, undermount  | 
 | **`Martial Melee Weapons`**  | - | -  |  -  | -  | -  | 
-| Piton-gauntlet  | 250¤  |  Special (2d6) / Piercing  |  3 lb.  | 2 | Augment, finesse, light, reload (20-M)  | 
-| Punch gun  | 350¤ |  Special (2d4) / Piercing  |  2 lb.  | 2 | Augment, finesse, light, feed (4 shots)  | 
+| Piton-gauntlet  | 250¤  |  Special* (2d6) / Piercing  |  3 lb.  | 2 | Augment, finesse, light, reload (20-M)  | 
+| Punch gun  | 350¤ |  Special* (2d4) / Piercing  |  2 lb.  | 2 | Augment, finesse, light, feed (4 shots)  | 
 | Spiked baseball bat  | 100¤  |  2d6 Bludgenoing/Piercing |  1 lb.  | 0  | Reach, versitle (2d8)  | 
 | Chainsaw | 500¤  |  2d8 Slashing  |  15 lb.  | 1 | Heavy, reload (20-M), two-handed, undermount  | 
 | Battle Drill | 500¤  |  2d8 Piercing  |  15 lb.  | 1  | Heavy, reload (20-M), two-handed, undermount  | 
-| Tesla glove | 1000¤  |  Special lightning  |  3 lb. | 2  | AP, augment, finesse, light, pincher, reload (Special-M)  |
+| Tesla glove | 1000¤  |  Special lightning*  |  3 lb. | 2  | AP, augment, finesse, light, pincher, reload (Special-M)  |
 | Katana (Upgrade Preorder Bonus) | 200¤  | 2d10 Slashing  |  3 lb.  |  0  | Finesse, two-handed  |
-| Rocket Hammer | 2000¤  |  2d6/3d6 bludgeoning  |  12 lb.  | 3 | Heavy, reach, two-handed |  
-| Plasma Sword | 10000¤  |  3d10 Lightning  |  5 lb.  | 5 | AP, versitle (3d12), reload (10-M) |
+| Rocket Hammer | 2000¤  |  3d6 bludgeoning  |  12 lb.  | 3 | Heavy, reach, two-handed |  
+| Plasma Sword | 10000¤  |  3d10 Special force*  |  5 lb.  | 5 | AP, versitle (3d12), reload (10-M) |
 
 
 **Piton-gauntlet**
@@ -618,11 +618,104 @@ Explosives can be triggered without an Intelligence
 (Demolitions) check, but one is required to plant a detonator
 or at least some form of trigger.
 
+**Damage**
+Grenades and explosives with the physical damage type
+deal bludgeoning damage unless otherwise stated. Medium
+or smaller targets that don't save against the Dexterity
+saving throw are knocked prone by the explosion.
+
 **Range** All grenades and explosives 2 lb. or less can be thrown by
 Medium-sized targets to a range of 60 feet. You cannot
 effectively throw explosives larger than 5 lb. The DM can
 alter these values if the thrower has a higher strength or is
 larger.
+
+**Reading The Table**
+**Exp.** All explosives have the Exp property (see Weapons).
+This entry indicates the area of effect.
+Detonator. This indicates the type of detonator required
+to trigger the explosive. Ignition—requires an ignition
+source (a flame or another explosive). Explosive—
+requires another explosive (it will not detonate with an
+ignition). Detonator—requires an actual detonator (it will
+not detonate otherwise).
+
+_Note. Grenades are equipped automatically with an_
+_impact detonator or 1-round timer detonator (choose when_
+_using the grenade)._
+
+**Symp (Sympathetic).** A "yes" indicates it can be detonated
+if caught in the radius of another explosion (50%
+chance). A "no" indicates it cannot, but it may still be detonated
+by another method initiated by another explosion as
+long as it has an appropriate detonator. A sympathetic explosion
+is treated as part of the same explosion only if it is
+located in the same area as the primary—otherwise, make a
+separate explosives attack.
+
+**Explosive Combat**
+Most explosives listed can be either a grenade or a planted
+explosive. Grenades can be thrown or loaded into a grenade
+launcher, and they detonate upon impact or on your
+next turn (beginning or ending), chosen when using the
+grenade. Planted explosives require a detonator.
+
+**Using Grenades**
+When making a grenade attack (or an attack where you
+throw an explosive), you pick a spot in range (60 feet if
+thrown). All targets in the blast radius must make a Dexterity
+saving throw or take full damage. Targets that make
+the save take half damage.
+
+**Direct Attack.** Grenade launchers, rocket launchers,
+ground heavy guns, plasma artillery systems, and any other
+firearm with an “exp” value can target an opponent directly,
+using the direct property. See the description of that
+property. They don’t benefit from _Impact Point_.
+**Dexterity Saving Throw DC.** The DC for the Dexterity
+saving throw is either 15 or 8 + your Dexterity modifier +
+your proficiency bonus, if applicable (whichever is higher).
+Targets that pass the saving throw still take half damage.
+Some grenades like EMP and nerve don’t require Dexterity
+saving throws. As mentioned previously, a saving roll of
+a natural 1 is a critical hit.
+
+**Using Demolitions**
+**Demolitions.** When detonating an explosive, all targets
+in the blast radius must beat the Dexterity saving throw
+DC or take full damage. Targets that make the save take
+half damage.
+**Dexterity Saving Throw DC.** The DC for the Dexterity
+saving throw equals 8 + your Dexterity modifier + your
+Intelligence (Demolitions) proficiency bonus. Targets that
+pass the saving throw still take half damage. As mentioned
+previously, a saving roll of a natural 1 is a critical hit.
+Proxy Detonation. Explosives always go off when their
+detonation conditions are met, regardless of whether the
+attacker can act in the encounter. The Dexterity saving
+throw DC of the explosive is set by the person making the
+Demolitions check, not the person who triggers the explosion. 
+If the explosive is thrown, then choose the higher DC
+between the creator and the thrower.
+
+**Properties of Both**
+**Damaging Structures, Inanimate Objects, and Helpless**
+**Creatures.** Anything in range that does not have a Dexterity
+score and is not moving takes maximum damage from
+the blast. Animated targets that are helpless against the
+blast (for instance, if the explosive is attached to them)
+cannot make saving throws and also take maximum damage.
+
+**After-effects.** After an explosive or grenade is detonated,
+the affected area provides half-cover for one round.
+
+**Impact Point.** Any creature within the same 5-foot
+space as a planted explosive or thrown grenade takes +1
+die of damage from a grenade attack (so a 2d6 concussion
+grenade will inflict 3d6 to any creature occupying the same
+space as the grenade when it detonates). This does not
+apply to “direct” attacks (as they have their own damage
+die boost).
 
 | Weapon  | Cost |   Damage | EXP | WT. | TL | Properties |
 | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
