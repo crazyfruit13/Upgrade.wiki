@@ -185,10 +185,10 @@ _weapon. It can no longer be used by Medium-sized users._
 | Net Gun  | 300¤ |  Special*  |  25/100 | 10 lb.  | 1  | Loading, heavy, undermount  |
 | Medium Machine Gun | 300¤ |  2d8 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (300 shots)  |
 | Machine light cannon | 300¤ |  2d10 bludgeoning |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (180 shots)  |
-| Rocket launcher | 450¤ |  6d6 piercing |  200/800 | 20 lb.  | 1  | AP, direct (8d6+6), exp (5 ft.), heavy, loading, undermount  |
+| Rocket launcher | 450¤ |  6d6 bludgeoning |  200/800 | 20 lb.  | 1  | AP, direct (8d6+6), exp (5 ft.), heavy, loading, undermount  |
 | Machine light cannon | 300¤ |  2d10 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (180 shots)  |
 | Rotary cannon | 500¤ |  3d6 piercing  |  100/400 | 65 lb.  | 1  | Auto-heavy (Special), heavy, feed (400 shots)  |
-| Flamethrower | 1,000¤ |  2d6 bludgeoning  |  Special* | 20 lb.  | 1  | Heavy, reload (10 shots), undermount  |
+| Flamethrower | 1,000¤ |  2d6 fire  |  Special* | 20 lb.  | 1  | Heavy, reload (10 shots), undermount  |
 | Acid Thrower (Bio)| 1,000¤ |  2d6 acid  |  Special* | 20 lb.  | 1  | Heavy, organic (5 shots)  |
 
 **Crankgun.** A primitive variation of the rotary cannon, the crank requires
