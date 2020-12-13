@@ -1272,8 +1272,37 @@ sold without ammunition).
 
 | Ammunition Type  | QTY |      Damage Application | Cost |
 | ------------- | ------------- |------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |  Content Cell  |
-| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  |
+| **`Energy`**  | - | -  |  -  |
+| Power cell- B  | 1  | Various  |  2¤  |
+| Power cell- M  | 1  |  Various  |  10¤  |
+| Power cell- H  | 1  |  Various  |  100¤  |
+| **`Kinetic`**  | - | -  |  -  |
+| Caseless round  | 20  | Any  |  4¤  |
+| Explosive spheres  | 1  | Any  |  20¤  |
+| ESP bullet  | 20  | Any  |  4¤  |
+| Heavy shell  | 1  | Any  |  10¤  |
+| Sawblade  | 1  | Any  |  1¤  |
+| Shotgun slug  | 10  | Any  |  2¤  |
+| Net cartridge  | 1  | -  |  5¤  |
+| Traditional bullet  | 20  | Damage Die D4  |  1¤  |
+| Traditional bullet  | 20  | Damage Die D6  |  2¤  |
+| Traditional bullet  | 20  | Damage Die D8  |  5¤  |
+| Traditional bullet  | 20  | Damage Die D10  |  10¤  |
+| Traditional bullet  | 20  | Damage Die D12  |  15¤  |
+| **`Injections`**  | - | -  |  -  |
+| Detonator  | 1  | -  |  10¤  |
+| Fear  | 1  | -  |  100¤  |
+| Narcosynthesis  | 1  | -  |  20¤  |
+| Open Mind  | 1  | -  |  150¤  |
+| Paralysis  | 1  | -  |  75¤  |
+| Pain  | 1  | -  |  100¤  |
+| Sleep  | 1  | -  |  100¤  |
+| Slow  | 1  | -  |  50¤  |
+| **`Alternate`**  | - | -  |  -  |
+| Armor Piercing  | -  | -  |  x5  |
+| Rubber  | -  | -  |  x3  |
+| Tracer  | -  | -  |  x4  |
+| Unusual Ammunition  | -  | -  |  x3-x4  |
 
 ## Alternate Ammunitions 
 Certain weapons can have their standard ammunition altered
@@ -1414,7 +1443,7 @@ out the window.
 | Aramid Combat Suit  | 200¤  | 5  |  - | Fire, slashing  |  Bludgeoning, lightning   |   -   | - |
 | Aramid Survival Suit  | 300¤  | 6  |  Poison | -  |  Lightning   |   -   | - |
 | **`Heavy Armor`**  | - | -  |  -  | -  | -  | -  | -  |
-| Flak Longcot  | 100¤  | 7  |  - | -  |  -   |   -   | - |
+| Flak Longcot  | 100¤  | 7  |  - | -  |  -   |   -   | Head exposed |
 | Carbide Armor  | 250¤  | 7  |  - | Bludgeoning, fire, cold  |  -   |   -   | - |
 | Tactical Body Armor  | 300¤  | 8  |  - | -  |  -   |   -   | - |
 
