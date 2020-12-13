@@ -479,7 +479,7 @@ cell. Using the weapon for intimidation does not expend
 energy (unless you want it to).
 
 | Weapon  | Cost |  Damage | WT. | TL | Properties |
-| ------------- | ------------- |------------- | ------------- | ------------- | 
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- | 
 | **`Simple Melee Weapons`**  | - | -  |  -  | -  | -  | 
 | Brass knuckles  | 5¤ | +2 bludgeoning |  1/2 lb.  | 0 | Augment, Finesse, light | 
 | Collapsible baton  | 25¤  |  1D6 bludgeoning  |  1 lb.  | 0  | Finesse, light |
@@ -568,7 +568,7 @@ and damage rolls.
 ### Other Weapons
 
 | Weapon  | Cost |  Damage | WT. | TL | Properties |
-| ------------- | ------------- |------------- | ------------- | ------------- | 
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- | 
 | Compound longbow  | 500¤ | Special piercing |  4 lb.  | 0 | Ammunition (range 200/600), heavy, two-handed | 
 | Carbon crossbow  | 500¤ | 2d8 piercing |  6 lb.  | 0 | Ammunition (range 200/600), heavy, loading, two-handed | 
 
