@@ -183,12 +183,12 @@ _weapon. It can no longer be used by Medium-sized users._
 | Crankgun | 500¤ | 2D8 piercing  |  100/400  | 75 lb.  | 0 | Auto-heavy (Special), heavy, feed (200 shots)  |
 | Grappling Hook  | 300¤ |  1d10 special*  |  100/600 | 50 lb.  | 1  | Loading, undermount  |
 | Net Gun  | 300¤ |  Special*  |  25/100 | 10 lb.  | 1  | Loading, heavy, undermount  |
-| Medium Machine Gun | 300¤ |  2d8 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, feed (300 shots)  |
-| Machine light cannon | 300¤ |  2d10 bludgeoning |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, feed (180 shots)  |
+| Medium Machine Gun | 300¤ |  3d8 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy 3d8), heavy, feed (300 shots)  |
+| Machine light cannon | 300¤ |  3d10 bludgeoning |  100/400 | 30 lb.  | 1  | Auto-heavy (3d8), heavy, feed (180 shots)  |
 | Rocket launcher | 450¤ |  6d6 bludgeoning |  200/800 | 20 lb.  | 1  | AP, direct (8d6+6), exp (5 ft.), heavy, loading, undermount  |
 | Rotary cannon | 500¤ |  3d6 piercing  |  100/400 | 65 lb.  | 1  | Auto-heavy (Special), heavy, feed (400 shots)  |
-| Flamethrower | 1,000¤ |  2d6 fire  |  Special* | 20 lb.  | 1  | Heavy, reload (10 shots), undermount  |
-| Acid Thrower (Bio)| 1,000¤ |  2d6 acid  |  Special* | 20 lb.  | 1  | Heavy, organic (5 shots)  |
+| Flamethrower | 1,000¤ |  3d6 fire  |  Special* | 20 lb.  | 1  | Heavy, reload (10 shots), undermount  |
+| Acid Thrower (Bio)| 1,000¤ |  3d6 acid  |  Special* | 20 lb.  | 1  | Heavy, organic (5 shots)  |
 
 **Crankgun.** A primitive variation of the rotary cannon, the crank requires
 physical strength on behalf of the user to spin the
@@ -398,8 +398,14 @@ _sized users._
 
 | Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
 | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
-| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Assault rifle  | 300¤ | 2D8 Piercing | 100/400  |  7 lb.  | 1 | Auto (1d10), reload (50 shots) | 
+| Sniper rifle  | 300¤  |  2D12 Piercing  |  200/600  | 8 lb.  | 1  | Breech (5 shots), sniper (+1) |
+| Caseless rifle  | 450¤ | 3D6 Piercing | 100/400  |  10 lb.  | 1 | Auto (1d8), reload (100 shots) |
+| ESP rifle  | 600¤ | 2D8 Piercing | 80/320  |  10 lb.  | 2 | ESP (Auto 1d10, Auto-Heavy 2d8), reload (80 shots) |
+| Shotgun  | 300¤ | 2D10 Piercing | 30/120  |  7 lb.  | 0 | Breech (6 shots), shotgun, undermount | 
+| Machine shotgun  | 600¤ | 2D10 Piercing | 30/120  |  7 lb.  | 1 | Auto-Heavy (1d12), reload (20 shots), shotgun | 
+| Submachine gun  | 300¤ | 1D6 Piercing | 80/320  |  6 lb.  | 1 | Auto (2d8), reload (80 shots) |
+| Semi-Automatic Rifle  | 200¤ | 1D12 Piercing | 100/400  |  7 lb.  | 1 | Reload (30 shots) | 
 
 ### Super Heavy Weapons
 These are weapons with the potential of incredible damage
@@ -540,7 +546,7 @@ In autofire mode, use the alternate damage value listed on the weapon table, and
 Auto-Heavy can fire in single-shot mode or in aggressive 10-round bursts
 (also called an autofire attack). In single-shot mode, the
 weapon uses its normal damage die. In autofire mode, use
-the alternate damage value listed on the weapon table, and add an additional damage die.
+the alternate damage value listed on the weapon table, and add an additional damage die. 
 
 All auto or auto-heavy weapons also have the burst fire
 property (thus, it is not listed on the table). When making a
