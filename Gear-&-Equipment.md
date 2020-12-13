@@ -334,7 +334,7 @@ using.
 | Grappling Hook  | 50¤ |  1d6 special*  |  25/100 | 2 lb.  | 1  | Loading, undermount  |
 | High-calibre autoloader  | 250¤ |  3d4 piercing  |  40/160 | 2 lb.  | 1  | Reload (8 shots)  |
 | Low-calibre autoloader  | 150¤ |  2d4 piercing  |  40/160 | 2 lb.  | 1  | light, Reload (16 shots)  |
-| Light machine gun | 500¤ |  1d8 piercing  |  50/250 | 4 lb.  | 1  | Auto (1d6), light, reload (40 shots)  |
+| Machine pistol | 500¤ |  1d8 piercing  |  50/250 | 4 lb.  | 1  | Auto (1d6), light, reload (40 shots)  |
 | One-handed grenade launcher | 300¤ |  Varies  |  50/200 | 8 lb.  | 1  | Grenade, loading, undermount  |
 
 **Air dart pistol**
