@@ -146,7 +146,7 @@ add-on twice). [Damien Knight commented: "Send this to PR for a rework."]
 weapons and give you advantage with grapple checks.
 
 **Property (Legs).** An extra set of legs gives you advantage
-against being knocked prone and your speed increases by 5 feet.B
+against being knocked prone and your speed increases by 5 feet.
 
 **Biofort**
 The bio fort enhances or replaces major internal organs like your
