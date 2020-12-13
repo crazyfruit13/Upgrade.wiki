@@ -183,10 +183,10 @@ _weapon. It can no longer be used by Medium-sized users._
 | Crankgun | 500¤ | 2D8 piercing  |  100/400  | 75 lb.  | 0 | Auto-heavy (Special), heavy, feed (200 shots)  |
 | Grappling Hook  | 300¤ |  1d10 special*  |  100/600 | 50 lb.  | 1  | Loading, undermount  |
 | Net Gun  | 300¤ |  Special*  |  25/100 | 10 lb.  | 1  | Loading, heavy, undermount  |
-| Medium Machine Gun | 300¤ |  3d8 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy 3d8), heavy, feed (300 shots)  |
-| Machine light cannon | 300¤ |  3d10 bludgeoning |  100/400 | 30 lb.  | 1  | Auto-heavy (3d8), heavy, feed (180 shots)  |
-| Rocket launcher | 450¤ |  6d6 bludgeoning |  200/800 | 20 lb.  | 1  | AP, direct (8d6+6), exp (5 ft.), heavy, loading, undermount  |
-| Rotary cannon | 500¤ |  3d6 piercing  |  100/400 | 65 lb.  | 1  | Auto-heavy (Special), heavy, feed (400 shots)  |
+| Medium Machine Gun | 600¤ |  3d8 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (3d8), heavy, feed (300 shots)  |
+| Machine light cannon | 600¤ |  3d10 bludgeoning |  100/400 | 30 lb.  | 1  | Auto-heavy (3d8), heavy, feed (180 shots)  |
+| Rocket launcher | 850¤ |  6d6 bludgeoning |  200/800 | 20 lb.  | 1  | AP, direct (8d6+6), exp (5 ft.), heavy, loading, undermount  |
+| Rotary cannon | 600¤ |  3d6 piercing  |  100/400 | 65 lb.  | 1  | Auto-heavy (Special), heavy, feed (400 shots)  |
 | Flamethrower | 1,000¤ |  3d6 fire  |  Special* | 20 lb.  | 1  | Heavy, reload (10 shots), undermount  |
 | Acid Thrower (Bio)| 1,000¤ |  3d6 acid  |  Special* | 20 lb.  | 1  | Heavy, organic (5 shots)  |
 
@@ -399,13 +399,29 @@ _sized users._
 | Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
 | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
 | Assault rifle  | 300¤ | 2D8 Piercing | 100/400  |  7 lb.  | 1 | Auto (1d10), reload (50 shots) | 
-| Sniper rifle  | 300¤  |  2D12 Piercing  |  200/600  | 8 lb.  | 1  | Breech (5 shots), sniper (+1) |
-| Caseless rifle  | 450¤ | 3D6 Piercing | 100/400  |  10 lb.  | 1 | Auto (1d8), reload (100 shots) |
+| Sniper rifle  | 400¤  |  2D12 Piercing  |  200/600  | 8 lb.  | 1  | Breech (5 shots), sniper (+1) |
+| Caseless rifle  | 450¤ | 3D6 Piercing | 100/400  |  10 lb.  | 1 | Auto (1D10), reload (100 shots) |
 | ESP rifle  | 600¤ | 2D8 Piercing | 80/320  |  10 lb.  | 2 | ESP (Auto 1d10, Auto-Heavy 2d8), reload (80 shots) |
 | Shotgun  | 300¤ | 2D10 Piercing | 30/120  |  7 lb.  | 0 | Breech (6 shots), shotgun, undermount | 
-| Machine shotgun  | 600¤ | 2D10 Piercing | 30/120  |  7 lb.  | 1 | Auto-Heavy (1d12), reload (20 shots), shotgun | 
-| Submachine gun  | 300¤ | 1D6 Piercing | 80/320  |  6 lb.  | 1 | Auto (2d8), reload (80 shots) |
+| Machine shotgun  | 600¤ | 2D10 Piercing | 30/120  |  7 lb.  | 1 | Auto (1d12), reload (20 shots), shotgun | 
+| Submachine gun  | 400¤ | 1D6 Piercing | 80/320  |  6 lb.  | 1 | Auto (2d8), reload (80 shots) |
 | Semi-Automatic Rifle  | 200¤ | 1D12 Piercing | 100/400  |  7 lb.  | 1 | Reload (30 shots) | 
+| Nailgun  | 1000¤ | 1D6 Piercing | 150/600  |  15 lb.  | 3 | Auto (1d8), magnetic, reload (30 shots) | 
+| Grappling Hook  | 150¤ | 1D6 Special | 75/300  |  20 lb.  | 1 | Loading, undermount | 
+| Grenade light weapon  | 300¤ | Varies | 50/200  |  10 lb.  | 1 | Breech (6 shots), grenade, undermount | 
+
+**Nailgun**This is no longer a utility device; this nailgun has been
+built for combat. Derived from magnetically-accelerated
+firearms, the nailgun inflicts less damage, given its
+flechettes are accelerated at less speed. However, given
+their increased mass, these narrow rods have the capacity
+of pinning targets to walls and terrain. In a pinch, this could
+be used to secure a makeshift barricade, although you
+wouldn’t want to build a house with it.
+> **Pinned (3rd level).** If you roll a natural 20 or reduce a
+target to 0 hit points) and there is a solid surface within 10
+feet behind it, the target is pushed to the surface and restrained
+until the end of your next turn. 
 
 ### Super Heavy Weapons
 These are weapons with the potential of incredible damage
@@ -434,8 +450,12 @@ _users._
 
 | Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
 | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
-| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Autocannon  | 2500¤  | 3D8+6 Piercing |  300/1200  | 200 lb.  | 1 | AP, auto-heavy (3d10+6), heavy, feed (200 shots)  |
+| Mortar  | 500¤  |  _  |  100/200  | 50 lb.  | 1 | Grenade, heavy, loading  |
+| Grappling Hook  | 5000¤ |  1d10+6 Special*  |  300/1200 | 90 lb.  | 1  | Loading, undermount  |
+| Volley Gun ESP  | 10000¤ |  8d6+6 Piercing*  |  250/1000 | 350 lb.  | 2  | AP, auto-heavy (6d8+8), heavy, feed (500 shots)  |
+| Ground Heavy Gun  | 20000¤ |  3d10+6 Bludgeoning  |  400/1600 | 185 lb.  | 2  | AP, direct (6d10+10), exp (10 ft.), heavy, loading  |
+
 
 ### Melee Weapons
 Close combat is not the focus of the modern high-tech military.
@@ -458,10 +478,122 @@ make an attack with a melee weapon that has an energy
 cell. Using the weapon for intimidation does not expend
 energy (unless you want it to).
 
-| Weapon  | Cost |   Damage | WT. | TL | Properties |
-| ------------- | ------------- |------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | 
-| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  |
+| Weapon  | Cost |  Damage | WT. | TL | Properties |
+| ------------- | ------------- |------------- | ------------- | ------------- | 
+| **`Simple Melee Weapons`**  | - | -  |  -  | -  | -  | 
+| Brass knuckles  | 5¤ | +2 bludgeoning |  1/2 lb.  | 0 | Augment, Finesse, light | 
+| Collapsible baton  | 25¤  |  1D6 bludgeoning  |  1 lb.  | 0  | Finesse, light |
+| Butterfly knife | 25¤  |  1D6 slashing  |  1 lb.  | 0 | Finesse, light  | 
+| Fighting knife bayonet  | 25¤  |  1d6 piercing  |  2 lb.  | 0  | Finese, light, undermount  | 
+| Plug bayonet  | 10¤  |  1D4 piercing  |  1 lb.  | 0  | Finese, light, undermount  | 
+| **`Martial Melee Weapons`**  | - | -  |  -  | -  | -  | 
+| Piton-gauntlet  | 250¤  |  Special (2d6) / Piercing  |  3 lb.  | 2 | Augment, finesse, light, reload (20-M)  | 
+| Punch gun  | 350¤ |  Special (2d4) / Piercing  |  2 lb.  | 2 | Augment, finesse, light, feed (4 shots)  | 
+| Spiked baseball bat  | 100¤  |  2d6 Bludgenoing/Piercing |  1 lb.  | 0  | Reach, versitle (2d8)  | 
+| Chainsaw | 500¤  |  2d8 Slashing  |  15 lb.  | 1 | Heavy, reload (20-M), two-handed, undermount  | 
+| Battle Drill | 500¤  |  2d8 Piercing  |  15 lb.  | 1  | Heavy, reload (20-M), two-handed, undermount  | 
+| Tesla glove | 1000¤  |  Special lightning  |  3 lb. | 2  | AP, augment, finesse, light, pincher, reload (Special-M)  |
+| Katana (Upgrade Preorder Bonus) | 200¤  | 2d10 Slashing  |  3 lb.  |  0  | Finesse, two-handed  |
+| Rocket Hammer | 2000¤  |  2d6/3d6 bludgeoning  |  12 lb.  | 3 | Heavy, reach, two-handed |  
+| Plasma Sword | 10000¤  |  3d10 Lightning  |  5 lb.  | 5 | AP, versitle (3d12), reload (10-M) |
+
+
+**Piton-gauntlet**
+This weapon mounts to the forearm and is effectively a
+captive bolt pistol. When activated, it propels a titanium
+rod three inches from your fist (or as much as a foot for
+larger models). Spring action recoil returns the rod to its
+housing an instant later. The ejection system utilizes compressed
+air containing enough pressure for five minutes,
+and refilling the air tank requires one minute.
+If you hit a creature with a melee attack, you can activate
+the piton-gauntlet to inflict additional 1d6 damage on
+the target. Once you use the piton, you
+cannot use it again until the beginning of your next turn.
+
+**Punch gun**
+Effectively an impact-triggered firearm, the punch-gun
+only discharges when a short relay is trigged an inch from
+your unarmed attack. Earlier versions of the weapon use basic chemical projectiles.
+At TL4, this is often replaced with a laser, and at TL5 with a plasma weapon (such variations
+usually combine with an armored gauntlet to protect the wielder against backblast).
+If you hit a creature with a melee attack, you can activate
+the punch gun to inflict additional damage on the target equal to the weapons damage die.
+
+**Tesla Glove**
+This unique item is equipped with more than a half-dozen
+resonant transformers that conduct severe electrical shocks
+to a target when you impact with a physical hit.
+If you don't hit any creature during a round, at the start
+of your next turn, increase the damage of your next hit
+with this weapon by +2. This is cumulative up to +8 damage.
+After you hit any creature, the cumulative damage is
+inflicted, and the bonus is reduced back to 0. At the start of
+combat, unless you are surprised, the glove is assumed to
+be primed to +8 damage. 
+
+**Rocket Hammer**
+A similar weapon to the buzz baton, the sick stick is designed
+to induce nausea upon contact. Basic damage is
+bludgeoning. As part of a hit, you can use a cell charge to
+force a Medium-sized target or smaller to make a DC 15
+Constitution saving throw or be poisoned for one minute.
+If a target saves, it is immune to the effect for one hour.
+The target can repeat the same at the end of each of its
+turns.
+
+**Plasma Sword**
+Any energy sword is effectively a magnetically bound rod
+of plasma capable of slicing nearly everything except another
+energy sword. Variations go by many names and
+many shapes, but they all share common qualities. You
+must be proficient with this weapon to gain any of its benefits.
+The sword can be activated and deactivated with a
+bonus action and, once turned on, uses a charge which can
+last up to five minutes.
+
+**Deflection (4th level).** You gain a +1 bonus to AC as
+long as you don’t wield a shield; this increases to +2 at 8th
+level.
+
+**Rebound (6th level).** If an opponent misses you with a
+ranged energy weapon (laser, nuclear, plasma), you can use
+a reaction to reflect that attack to any target you can see.
+You have disadvantage with this attack. At 10th level, you
+no longer have disadvantage.
+
+**Enhanced Skill (12th level).** You gain a +1 bonus to attack
+and damage rolls.
+
+### Other Weapons
+
+| Weapon  | Cost |  Damage | WT. | TL | Properties |
+| ------------- | ------------- |------------- | ------------- | ------------- | 
+| Compound longbow  | 500¤ | Special piercing |  4 lb.  | 0 | Ammunition (range 200/600), heavy, two-handed | 
+| Carbon crossbow  | 500¤ | 2d8 piercing |  6 lb.  | 0 | Ammunition (range 200/600), heavy, loading, two-handed | 
+
+**Compound longbow**
+Compound bows are fashioned of steel or aluminum—a
+few rare models are constructed from carbon fiber or microlattice.
+Their power comes from a series of pulleys, cams,
+and levers. They do not warp and can be adjusted for a
+variety of conditions.
+
+A compound longbow can be adjusted for greater force
+at the cost of a more demanding draw. Using settings
+above the first requires proficiency with the weapon and
+the listed minimum Strength score. Setting 1— 2d6 piercing;
+setting 2—Str 15, 2d8 piercing; setting 3—Str 18, 2d10
+piercing; setting 4—Str 20, 2d12 piercing. It takes a full
+minute to adjust to a new setting.
+
+**Carbon Crossbow**
+The weapon is a sleek, smooth, multi-piece item of black
+and silver, constructed from polymer and carbon fiber. The
+weapon is less clumsy than ancient designs.
+The carbon crossbow comes with a range-finding scope.
+Use a bonus action to aim with the scope, nullifying the
+disadvantage of firing long-range.
 
 ### Demolitions
 Regardless if you throw it or set it, the controlled, sudden
