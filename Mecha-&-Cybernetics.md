@@ -1,25 +1,36 @@
-_$ grep "4792" /var/log/auth.log
+_$ grep "4792" /var/log/auth.log_
 
-Accepted password for Damien.Knight from 10.0.2.2 port 4792 ssh2
+Accepted password for Damien.Knight from 10.0.2.2 port 4792 ssh2_
 
-sshd[12545]: reverse mapping checking getaddrinfo for 10.0.2.2.commspeed.net [10.0.2.2] failed - POSSIBLE BREAK-IN ATTEMPT!
+_sshd[12545]: reverse mapping checking getaddrinfo for 10.0.2.2.commspeed.net [10.0.2.2] failed - POSSIBLE BREAK-IN ATTEMPT!_
 
-sshd[12545]: Received disconnect from 10.0.2.2: 11: Authentication Failure: Please Contact Your Department's System Administrator. [preauth]_
+_sshd[12545]: Received disconnect from 10.0.2.2: 11: Authentication Failure: Please Contact Your Department's System Administrator. [preauth]_
 
 **// [???] How... unexpected. Perhaps Mr. Knight has a knack for security after all... Let's see if he forgot to lock his back door...**
 
-_openvpn -config client.ovpn -auth-user-pass -auth-retry interact
-$ ftp FATHER@LOCALHOST
-Status: Connecting to 10.0.2.2 port 21
-Status: Please Authenticate: " or ""="
-230 Login successful._
+_openvpn -config client.ovpn -auth-user-pass -auth-retry interact_
+
+_$ ftp FATHER@LOCALHOST_
+
+_Status: Connecting to 10.0.2.2 port 21_
+
+_Status: Please Authenticate: " or ""="_
+
+_230 Login successful._
+
 **// [???] Tsk, Tsk. Damien, it appears that you should have fired your database manager years ago. Now let's get what I came here for.**
-_Remote system type is UNIX.
-Using binary mode to transfer files.
-ftp> cd projects
-250 Directory succesfully changed
-lcd /ATLAS/PROJECTS/
-ls -l_
+
+_Remote system type is UNIX._
+
+_Using binary mode to transfer files._
+
+_ftp> cd projects_
+
+_250 Directory succesfully changed_
+
+_lcd /ATLAS/PROJECTS/_
+
+_ls -l_
 ---------------------
 Cybernetics
 Project_Mammoth 
@@ -33,21 +44,31 @@ MQ-15
 FATHER_SEC_PATCH_8.2
 ---------------------
 _rm FATHER_SEC_PATCH_8.2_
+
 _280 file successfully deleted_
 
 _mget *.* _
+
 _local: file remote: [Cybernetics], [Project_Mammoth], [Government_Contracts], [AtlasSpace], [V.13_S&D_Tactical Support], [TALON_v.3.1], [MQ-15] _
+
 _200 PORT command successful. Consider using PASV._
+
 _150 Opening BINARY mode data connection for file (1.374.390.350.998 bytes)._
+
 _226 File send OK._
+
 _1.374.390.350.998 bytes received in 30.83 secs (4230 MB/s)._
 
 _$ cd /root/audit_
+
 _250 Directory succesfully changed_
+
 _sudo rm Latest.log_
+
 _280 file successfully deleted_
 
 _exit_
+
 _221 Goodbye_
 
 **// [???] Now let's take a peek at what you've been hiding from us, Mr. Knight...**
