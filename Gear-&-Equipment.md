@@ -1404,7 +1404,7 @@ out the window.
 ***
 
 | Armor  | Cost | Hard |   Immune | Strong | Weak | Useless | Drawback
-| ------------- | ------------- |------------- | ------------- |
+| ------------- | ------------- |------------- | ------------- |  ------------- |------------- | ------------- |
 | **`Light Armor`**  | - | -  |  -  | -  | -  | -  | -  |
 | Textile  | 20¤  | 2  |  - | -  | Piercing, Fire  |  Lightning  | Head exposed  |
 | Ballistics Armor  | 60¤  |  3  |  -  | Slashing  |  -  | - |
@@ -1452,7 +1452,7 @@ than defensive bonuses.
 
 **Active Shields**
 | Armor  | Cost | Hard |  AC Boost | Power
-| ------------- | ------------- |------------- | ------------- |
+| ------------- | ------------- |------------- | ------------- | ------------- |
 | Forced Defense Shield | 250¤ | 1 | - | - |
 | Energy Shield | 5000¤ | 3  |  +2  | M (20) |
 | Deployable Shield | 11,000¤ | 4  |  +2/+3  | H |
@@ -1495,7 +1495,7 @@ bonus to AC.
 
 **Force Shields**
 | Armor  | Cost | Hard |   AC Boost | Strong | Weak | Useless | Drawback
-| ------------- | ------------- |------------- | ------------- |
+| ------------- | ------------- |------------- | ------------- |  ------------- | ------------- |------------- | ------------- |
 | Repulsor Engine  | 15,000¤ | 3  |  -  | -  | -  | -  | -  |
 | Energy Dome (MK 1)  | 25,000¤ | 2  |  +2  | -  | -  | -  | -  |
 | Kinetic Baffle | 26,000¤ | 4  |  -  | Piercing  | -  | -  | Protects Against Ranged Attacks Only  |
@@ -1561,7 +1561,7 @@ alter it.
 
 **Exo-Armor**
 | Armor  | Cost | Hard |  Immune | Strong | Weak | Weight | Power
-| ------------- | ------------- |------------- | ------------- |
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 | **`Light Armor`**  | - | -  |  -  | -  | -  | -  | -  |
 | YF-21 Skinsuit  | 65,000¤ | 4  |  Posion  | Acid, cold, fire, bludgeoning, piercing, slashing  | -  | 265 lb.  | 10 (H) |
 | **`Medium Armor`**  | - | -  |  -  | -  | -  | -  | -  |
@@ -1731,27 +1731,27 @@ and recovers from any disease or poison.
 
 ## Bags
 
--Aluminum case 10 lb. medium,  5 lb $50
+-Aluminum case 10 lb. medium,  5 lb 50¤
  A travel case is a reinforced metal box with foam inserts. Wing-style clamps keep it from opening accidentally. Can carry 10 pounds of gear.
 
--Aluminum case 40 lb large 10 lb $190
+-Aluminum case 40 lb large 10 lb 190¤
  A travel case is a reinforced metal box with foam inserts. Wing-style clamps keep it from opening accidentally. Can carry 40 pounds of gear.
 
 -Aluminum case 75 lb large 15 lb $250
  A travel case is a reinforced metal box with foam inserts. Wing-style clamps keep it from opening accidentally. Can carry 75 pounds of gear.
 
--Briefcase medium 2 lb $60
+-Briefcase medium 2 lb 60¤
  A briefcase can carry up to 5 pounds worth of gear. A briefcase can be locked, but it’s cheap lock is not very secure
 
--Contractor’s Field Bag Medium 2 lb $30
+-Contractor’s Field Bag Medium 2 lb 30¤
  A combination tool bag and notebook computer case, this has pockets for tools, pens, notepads and cell phones. It even has a clear plastic flap for maps or plans. Made of durable fabric, it holds 10 pounds worth of equipment and comes with a shoulder strap.
 
--Day Pack Small 2 lb $20 
+-Day Pack Small 2 lb 20¤ 
 This is a small backpack, the sort often used by students to carry their books around, or by outdoor enthusiasts on short hikes. It holds 8 pounds of gear and fits comfortably over one or both shoulders.
 
--Handbag small1 lb $40 
+-Handbag small1 lb 40¤ 
 Handbags provide another way to carry 2 pounds of equipment. The cost shown is for a basic bag; high-fashion purses can increase the cost.
 
--Range Pack Standard 2 lb $30 This lightweight black bag has a spacious inner compartment capable of holding roughly 8 pounds of gear and can hold an additional 4 pounds in six zippered external compartments. The larger version holds 12 pounds of equipment in the internal compartment and another 6 pounds in the zippered external pouches. A range pack easily holds several pistols and a submachine gun and the larger version can hold disassembled rifles.
+-Range Pack Standard 2 lb 30¤ This lightweight black bag has a spacious inner compartment capable of holding roughly 8 pounds of gear and can hold an additional 4 pounds in six zippered external compartments. The larger version holds 12 pounds of equipment in the internal compartment and another 6 pounds in the zippered external pouches. A range pack easily holds several pistols and a submachine gun and the larger version can hold disassembled rifles.
 
--Patrol box medium 4 lb $80 Originally developed for use by police officers, this portable file cabinet has found favor with traveling salespeople. This hard-sided briefcase takes up the passenger seat of an automobile and provides easy access to files, storage for a laptop computer and a writing surface. It holds 5 pounds worth of equipment and has an average lock.
+-Patrol box medium 4 lb 80¤ Originally developed for use by police officers, this portable file cabinet has found favor with traveling salespeople. This hard-sided briefcase takes up the passenger seat of an automobile and provides easy access to files, storage for a laptop computer and a writing surface. It holds 5 pounds worth of equipment and has an average lock.
