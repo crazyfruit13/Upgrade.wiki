@@ -552,17 +552,17 @@ The sword can be activated and deactivated with a
 bonus action and, once turned on, uses a charge which can
 last up to five minutes.
 
-**Deflection (4th level).** You gain a +1 bonus to AC as
+> **Deflection (4th level).** You gain a +1 bonus to AC as
 long as you don’t wield a shield; this increases to +2 at 8th
 level.
 
-**Rebound (6th level).** If an opponent misses you with a
+> **Rebound (6th level).** If an opponent misses you with a
 ranged energy weapon (laser, nuclear, plasma), you can use
 a reaction to reflect that attack to any target you can see.
 You have disadvantage with this attack. At 10th level, you
 no longer have disadvantage.
 
-**Enhanced Skill (12th level).** You gain a +1 bonus to attack
+> **Enhanced Skill (12th level).** You gain a +1 bonus to attack
 and damage rolls.
 
 ### Other Weapons
