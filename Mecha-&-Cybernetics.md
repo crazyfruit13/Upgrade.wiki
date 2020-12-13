@@ -32,18 +32,17 @@ _lcd /ATLAS/PROJECTS/_
 
 _ls -l_
 
-______________________
-Cybernetics
-Project_Mammoth 
-Government_Contracts 
-Cadillac_i3_Clarity
-AtlasSpace
-iHeart_(Directory has moved to /defunct)
-V.13_S&D_Tactical Support
-TALON_v.3.1
-MQ-15
-FATHER_SEC_PATCH_8.2
-______________________
+|ATLAS MACRTOTECHNOLOGY INTRANET |
+|Cybernetics|
+|Project_Mammoth| 
+|Government_Contracts| 
+|Cadillac_i3_Clarity|
+|AtlasSpace|
+|iHeart_(Directory has moved to /defunct)|
+|V.13_S&D_Tactical Support|
+|TALON_v.3.1|
+|MQ-15|
+|FATHER_SEC_PATCH_8.2|
 
 _rm FATHER_SEC_PATCH_8.2_
 
