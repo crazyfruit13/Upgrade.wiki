@@ -1394,3 +1394,364 @@ the beginning of its turn, the target can make a DC 13
 Constitution saving throw. It must pass two consecutive
 saving throws to recover from this effect.
 
+# ARMOR
+Back in the medieval age, people protected themselves
+with clumsy suits of mail, perhaps the odd shield brandishing
+a crest. Thankfully, armor is no longer obvious, and can
+often be slipped underneath regular clothes. And then
+someone asks to don a giant power armor and subtlety goes
+out the window.
+***
+
+| Armor  | Cost | Hard |   Immune | Strong | Weak | Useless | Drawback
+| ------------- | ------------- |------------- | ------------- |
+| **`Light Armor`**  | - | -  |  -  | -  | -  | -  | -  |
+| Textile  | 20¤  | 2  |  - | -  | Piercing, Fire  |  Lightning  | Head exposed  |
+| Ballistics Armor  | 60¤  |  3  |  -  | Slashing  |  -  | - |
+| Synthetic Weave | 40¤  |  2  |  -  | Slashing  |  -  | Head exposed  |
+| **`Medium Armor`**  | - | -  |  -  | -  | -  | -  | -  |
+| Body Vest  | 50¤  | 4  |  - | -  |  -   |   -   | Head exposed  |
+| Aramid Combat Suit  | 200¤  | 5  |  - | Fire, slashing  |  Bludgeoning, lightning   |   -   | - |
+| Aramid Survival Suit  | 300¤  | 6  |  Poison | -  |  Lightning   |   -   | - |
+| **`Heavy Armor`**  | - | -  |  -  | -  | -  | -  | -  |
+| Flak Longcot  | 100¤  | 7  |  - | -  |  -   |   -   | - |
+| Carbide Armor  | 250¤  | 7  |  - | Bludgeoning, fire, cold  |  -   |   -   | - |
+| Tactical Body Armor  | 300¤  | 8  |  - | -  |  -   |   -   | - |
+
+**Aramid Survival Suit**
+**Mask.** You are immune to gas attacks and inhaled poisons.
+
+## Shields 
+Three types of personal shields are listed below, but not all
+are appropriate for every setting.
+
+**Active Shields.** This is the standard type of shield depicted
+in the 5e rules. These defense items often occupy a
+hand and date back to the age before firearms. They are
+unpopular in most modern combat situations as they encumber
+movement and are generally only useful for defense
+and not attack. While advanced models may have
+additional features compared to archaic shields, they function
+more or less the same.
+
+**Force Shields.** These are expensive and powerful defensive
+shields that can work in conjunction with traditional
+armor. They protect the user and everything the user is
+carrying and can sometimes be extended to encompass
+additional targets. Force shields increase Armor Hardness but often
+come with conditions for effectiveness. Active shields deactivate
+for a split second when the user makes an attack.
+Force shields are ineffective against melee attacks given
+their operation.
+
+**Self-Shields.** Not unlike more powerful force shields,
+self-shields are nearly skin-flush protective generators that
+defend a target from outside attack. Unlike force shields,
+self-shields offer regenerating temporary hit points rather
+than defensive bonuses.
+
+**Active Shields**
+| Armor  | Cost | Hard |  AC Boost | Power
+| ------------- | ------------- |------------- | ------------- |
+| Forced Defense Shield | 250¤ | 1 | - | - |
+| Energy Shield | 5000¤ | 3  |  +2  | M (20) |
+| Deployable Shield | 11,000¤ | 4  |  +2/+3  | H |
+
+**Forced Defense Shield**
+This is a heavy titanium shield with grooves on its bottom,
+allowing for a firm root into the ground. In addition, a
+locked slit can open once it has been planted.
+If planted into the ground as a bonus action, the shield
+remains upright and acts as three-quarters cover to anyone
+behind it (as well as offering its bonus to hardness). You must be
+occupying the same space as the shield to receive this benefit.
+
+**Energy Shield**
+Not an all-encompassing bubble, the energy shield is generated
+from an arm-mounted device. It can be activated
+with a free action on your turn and requires a free action to
+deactivate.
+> **Power.** Once turned on, it uses a charge, and if still on
+by the end of your next turn, it uses another charge.
+Operation. While activated, it operates like a traditional
+shield. While deactivated, it does not take up a hand.
+
+**Deployable Shield**
+This arm-mounted device remains concealed and unobtrusive
+until needed. When deployed (usually by a flick of the
+wrist), it instantly unfolds and slides into position to offer
+protection. A single energy cell is required for the deployment
+of the shield. While collapsed, it doesn’t grant its
+shield bonus, but it neither imposes its check nor its movement
+penalty.
+> **Standard Configuration.** Deploying the shield into
+standard configuration can occur on your turn as a bonus
+action. While deployed, the shield uses up a hand and
+grants a +2 bonus to AC.
+> **Tower Configuration.** Deploying the shield into tower
+configuration can occur on your turn as a bonus action.
+While deployed, the shield uses up a hand but grants a +3
+bonus to AC.
+
+**Force Shields**
+| Armor  | Cost | Hard |   AC Boost | Strong | Weak | Useless | Drawback
+| ------------- | ------------- |------------- | ------------- |
+| Repulsor Engine  | 15,000¤ | 3  |  -  | -  | -  | -  | -  |
+| Energy Dome (MK 1)  | 25,000¤ | 2  |  +2  | -  | -  | -  | -  |
+| Kinetic Baffle | 26,000¤ | 4  |  -  | Piercing  | -  | -  | Protects Against Ranged Attacks Only  |
+
+**Energy Dome**
+The energy drome is a powerful radiant field that possesses
+the capacity to protect multiple targets nearby.
+> **Dome.** The energy dome radiates 5 feet in every direction
+from you, and thus grants its AC and Hardness bonus to all creatures
+in range as well as you. You can, with a free action, extend
+the radius by an additional 5 feet, reducing the AC by 1
+(minimum 1).
+> **Power.** Once turned on, it uses a charge, and if still on
+by the end of your next turn, it uses another charge.
+
+**Self-Shield Brands**
+| Armor  | Cost | Temp HP Given |   Regeneration Per Turn | Power |
+| ------------- | ------------- |------------- | ------------- |------------- |
+| Mifune  | 1000¤ | 5  |  5  | M  |
+| Psycho  | 1250¤ | 10  |  10  | M  |
+| Viper  | 1500¤ | 10  |  10  | M  |
+| Moses  | 1750¤ | 20  |  5  | H  |
+| Taiden  | 2000¤ | 20  |  10  | H  |
+| Sabazios  | 6000¤ | 30  |  15  | H  |
+| Alphaden  | 8500¤ | 20  |  20  | H  |
+
+## Exo-Armor
+Powered armor, or exo-armor, is a powered mechanized
+unit controlled by a pilot inside. While several are not
+much bigger than their controllers, others weigh several
+tons and can tower over fifteen feet. Even though these are
+machines rather than creatures, Large suits can still
+squeeze like any other creature.
+Exo-armors are not mecha, as they operate mostly under
+conventional armor rules.
+***
+
+**Entering and Exiting Exo-Armor.** While under power, it
+is possible to don or remove exo-armor by using an action
+and expending 30 feet of movement (on the same turn).
+
+**Hit Points & Threshold.** Exo-armor has its own hit
+point total, which the wearer can shunt damage instead of
+taking it themselves. It also possesses a threshold, which is the
+maximum amount of damage the suit can absorb (or shunted
+to its own hit points) from a single hit (the wearer taking
+the rest). If exo-armor is reduced to 0 hit points, it can
+no longer absorb damage but is still functional. It is only
+considered disabled when its pilot is reduced to 0 hit
+points.
+
+**Shutdown.** Exo-armor, being more an occupied robot
+than a suit of armor, is vulnerable to effects that disable
+machines such as an electromagnetic pulse. Should the
+armor lose power and be unable to recover, the wearer is
+also immobilized but can escape from the armor by using
+three consecutive actions or bonus actions followed by 30
+feet of movement to extricate themselves.
+Weight. Exo-armor can support its own weight and does
+not encumber the user. Its movement value is also fixed,
+despite any other gear or abilities the user may possess to
+alter it.
+
+**Exo-Armor**
+| Armor  | Cost | Hard |  Immune | Strong | Weak | Weight | Power
+| ------------- | ------------- |------------- | ------------- |
+| **`Light Armor`**  | - | -  |  -  | -  | -  | -  | -  |
+| YF-21 Skinsuit  | 65,000¤ | 4  |  Posion  | Acid, cold, fire, bludgeoning, piercing, slashing  | -  | 265 lb.  | 10 (H) |
+| **`Medium Armor`**  | - | -  |  -  | -  | -  | -  | -  |
+| Combat Exoskeleton MK.II | 65,000¤ | 8 |  -  | Acid, cold, fire, bludgeoning  | -  | 1,950 lb.  | H  |
+| VF-1 Power Suit | 65,000¤ | 9  |  -  | Acid, cold, fire, bludgeoning, slashing | -  | 650 lb.  | H  |
+| 101A Vulture | 52,000¤ | 7  |  -  | Acid, cold, fire, bludgeoning  | -  | 350 lb.  | H  |
+| **`Heavy Armor`**  | - | -  |  -  | -  | -  | -  | -  |
+| Mobile Motor Armor | 70,000¤ | 10  |  -  | Acid, cold, fire, bludgeoning, slashing  | -  | 3,950 lb.  | H  |
+| Unit 01 Power Armor  | 100,000¤ | 10  |  Posion  | Acid, cold, fire, bludgeoning, piercing, slashing  | -  | 4,050 lb.  | H  |
+| ATAC-01 God Mech| 125,000¤ | 12  |  Posion  | Acid, cold, fire, necrotic, psychic, piercing, bludgeoning  | -  | 18,000 lb.  | H  |
+
+### Exo-Armor Statistics 
+**ACCESS DENIED**
+Public access to the information contained in the electronic copies of these documents posted on this web site is being denied pursuant to Exemption 1 of the Freedom of Information Act (FOIA), 5 U.S.C. §552 (b)(6), and the Company's implementing regulations at 34 CFR 5.71(a). If you believe this to be a mistake, please email Support@AtlasMacrotechnology.Gov. Thank you. 
+***
+
+# GEAR (Partially provided by Charlie Miles @Sknapp Attack, thank you!)
+
+Like weapons and armor, players can often field more powerful
+equipment dependent on their mission parameters.
+Unlike a fantasy setting, you are not expected to be carrying
+everything around with you wherever you go.
+***
+
+## Combat Accessories 
+**Bayonet Plug.** This is not a weapon but an adapter to
+add a melee weapon to any small arm, enabling either
+weapon to be used without dropping or holstering one.
+Only one- and two-handed small arms can be equipped
+with a melee weapon. One-handed small arms can be
+equipped with a dagger only. Two-handed small arms can
+be equipped with any light blade. **Costs: 20¤ **
+
+**Laser Sight.** There are two varieties of laser sight. The
+most well-known one is usually a green diode solid-state
+laser that paints a dot on the target, although this is more
+useful as a psychological attack (as most individuals find a
+target on their chest to be a great incentive to negotiate)
+than as an aiming aid, as it is only effective at normal range.
+The type snipers actually use is an infrared diode, which is
+invisible to everything except nightvision/darkvision, and
+acts as a rangefinder, allowing a sniper to precisely calculate
+the distance to the target. Both versions are included
+in this unit and may be toggled as a free action. Either way,
+the sight grants a +1 bonus to your first attack roll on each
+turn. **Costs: 2,000¤ **
+
+
+**Scope, Targeting.** This is a standard long-range targeting
+scope that can be fitted to any two-handed small arm or
+heavy weapon without an auto, blast, auto-heavy, or sonic
+property. It cannot be used with specialty weapons. Attaching
+the targeting scope gives the weapon the sniper (+1)
+property. **Costs: 100¤ **
+
+**Scope, Electro-Thermal/Magnetic.** An enhanced digital
+targeting scope, the ETM system can see past barricades,
+into rooms, safes, and even people. It can target lock weak
+points on potential targets like axles or hearts. This replaces
+a targeting scope. You can ignore one point of obstructing
+terrain for the purposes of line of sight (but not line of
+effect). **Costs: 2500¤**
+
+**Suppressor.** These attachments muffle the flash and
+sonic blast of explosively propelled firearms. By slowing
+the expanding gases exiting the barrel, the suppressor
+stems the acoustical signature but does not silence it completely—
+reducing it to merely loud instead of deafening.
+Suppressors cannot be used on shotguns, heavy weapons,
+or weapons rated higher than TL3 (most of which don’t
+need it in any case). Affixing a suppressor takes a standard
+action. You don’t automatically reveal your location if you
+are hiding and make a ranged attack. Anyone within the
+weapon’s normal range increment is still aware that a weapon
+has been fired, but not necessarily from where or by
+whom. **Costs: 75¤**
+
+## Kits & Tools
+| Item  | Cost | WT | TL |
+| ------------- | ------------- |  ------------- |  ------------- |
+| Medical Kit  | 50¤  | 2lb.  | 1 |
+| Engineering kit  | 100¤ | 10 lb.  | 0 |
+| Engineering kit | 200¤ | 10 lb.   | 1 |
+| Engineering kit  | 400¤ | 10 lb.   | 2 |
+| Engineering kit  | 800¤ | 10 lb.   | 3 |
+| Engineering kit | 1600¤ | 10 lb.   | 4 |
+| Engineering kit  | 3200¤ | 10 lb.   | 5 |
+| Drug kit  | 50¤ | 2 lb  | 1 |
+| Surgery kit  | 100¤ | 10 lb.  | 2 |
+| Hacking tools  | 50¤ | 10 lb.  | 3 |
+| Gas Mask  | 500¤ | 1 lb.  | 0 |
+| Digital Audio Recorder  | 10¤ | 1 lb.  | 1 |
+| Bolt Cutter  | 50¤ | 2 lb.  | 0 |
+| Duct Tape  | 1¤ | -  | 1 |
+| Multipurpose Tool  | 50¤ | 1 lb.  | 1 |
+| Mechanical Tool Kit  | 100¤ | 10.  | 1 |
+| Lock Release Gun | 50¤ | -  | 1 |
+| Evidence Kit | 50¤ | 5 lb.  | 1 |
+| Electrical Tool Kit | 100¤ | 10 lb.  | 1 |
+| Car jacking kit | 75¤ | 5 lb.  | 1 |
+
+## Power
+| Item  | Cost | WT | TL |
+| ------------- | ------------- |  ------------- |  ------------- |
+| Power Cell B  | 2¤  | 0.5lb.  | 2 |
+| Power Cell M  | 10¤  | 0.5lb.  | 2 |
+| Power Cell H  | 100¤  | 0.5lb.  | 2 |
+
+## Detonators
+| Item  | Cost | Power |
+| ------------- | ------------- |  ------------- |  
+| Impact trigger | 1¤  | -  | 
+| Motion trigger | 15¤  | B  | 
+| Pressure trigger | 20¤  | -  |
+| Radio trigger | 25¤  | B  | 
+| Timer trigger | 1¤  | -  |
+| Trip trigger | 5¤  | -  | 
+| Wired remote | 15¤  | B  | 
+
+## Gear 
+| Item  | Cost | Power | WT. |
+| ------------- | ------------- |  ------------- |   ------------- |  
+| Handcuffs | 3¤  | -  | - | 1 |
+| Holographic Generator| 15,000¤  | 10/H  | 30 lb. |
+| Infrared Googles | 6,000¤  | M  | 1 lb. |
+| Lighter | 1¤  | -  | - |
+| Metal Detector | 500¤  | M(30)  | 2 lb. |
+| Mircophone | 350¤  | B  | 1 |
+| Nano-Healer | 50¤  | 5/H  | - |
+| Shovel | 5¤  | -  | 1 lb. |
+| Smartphone | 100¤  | -  | - |
+| Two way radio | 20¤  | -  | 1 lb. |
+| Sunglasses | 50¤  | -  | - |
+| Tablet Assistant | 50¤  | -  | - |
+| Widget Bag | 250¤  | -  | - |
+| Camera, Digital | 100¤  | -  | - |
+
+
+**Tablet Assistant**
+This advanced piece of miniaturized
+electronics permits wireless access to the internet as well as
+providing dozens (if not thousands) of useful applications
+from being a GPS or radio to mimicking bodily functions
+and the sounds of laser swords. 
+
+**Widget Bag**
+You can use widgets to repair, modify, and
+create items, defraying the cost of repairs. You keep pieces
+handy for on-site repairs. These parts cannot be sold or
+traded, and they are useless to others. The parts work with
+any device you attempt to repair. When purchased, the bag
+has no widgets. When you scavenge technology, the GM
+may award a certain value in additional widgets, or you can
+simply buy a certain value of miscellaneous parts. Widgets
+count against the total treasure awarded. The weight of the
+widgets in the bag depends on your level (as you get better
+at separating useful objects from junk); level 1-6, 1 lb. per
+$500; level 7-13, 1 lb. per $1000; level 14-20, 1 lb. per
+$100,000.
+
+**Nano-Healer**
+Beyond just patching holes, these nanobots
+enter the body via an injection gun and repair it from
+within. The bots quickly run out of power after a few
+minutes. As an action, the target recovers 2d4+4 hit points
+and recovers from any disease or poison.
+
+## Bags
+
+-Aluminum case 10 lb. medium,  5 lb $50
+ A travel case is a reinforced metal box with foam inserts. Wing-style clamps keep it from opening accidentally. Can carry 10 pounds of gear.
+
+-Aluminum case 40 lb large 10 lb $190
+ A travel case is a reinforced metal box with foam inserts. Wing-style clamps keep it from opening accidentally. Can carry 40 pounds of gear.
+
+-Aluminum case 75 lb large 15 lb $250
+ A travel case is a reinforced metal box with foam inserts. Wing-style clamps keep it from opening accidentally. Can carry 75 pounds of gear.
+
+-Briefcase medium 2 lb $60
+ A briefcase can carry up to 5 pounds worth of gear. A briefcase can be locked, but it’s cheap lock is not very secure
+
+-Contractor’s Field Bag Medium 2 lb $30
+ A combination tool bag and notebook computer case, this has pockets for tools, pens, notepads and cell phones. It even has a clear plastic flap for maps or plans. Made of durable fabric, it holds 10 pounds worth of equipment and comes with a shoulder strap.
+
+-Day Pack Small 2 lb $20 
+This is a small backpack, the sort often used by students to carry their books around, or by outdoor enthusiasts on short hikes. It holds 8 pounds of gear and fits comfortably over one or both shoulders.
+
+-Handbag small1 lb $40 
+Handbags provide another way to carry 2 pounds of equipment. The cost shown is for a basic bag; high-fashion purses can increase the cost.
+
+-Range Pack Standard 2 lb $30 This lightweight black bag has a spacious inner compartment capable of holding roughly 8 pounds of gear and can hold an additional 4 pounds in six zippered external compartments. The larger version holds 12 pounds of equipment in the internal compartment and another 6 pounds in the zippered external pouches. A range pack easily holds several pistols and a submachine gun and the larger version can hold disassembled rifles.
+
+-Patrol box medium 4 lb $80 Originally developed for use by police officers, this portable file cabinet has found favor with traveling salespeople. This hard-sided briefcase takes up the passenger seat of an automobile and provides easy access to files, storage for a laptop computer and a writing surface. It holds 5 pounds worth of equipment and has an average lock.
