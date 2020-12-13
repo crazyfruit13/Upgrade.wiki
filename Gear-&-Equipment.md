@@ -183,8 +183,8 @@ _weapon. It can no longer be used by Medium-sized users._
 | Crankgun | 500¤ | 2D8 piercing  |  100/400  | 75 lb.  | 0 | Auto-heavy (Special), heavy, feed (200 shots)  |
 | Grappling Hook  | 300¤ |  1d10 special*  |  100/600 | 50 lb.  | 1  | Loading, undermount  |
 | Net Gun  | 300¤ |  Special*  |  25/100 | 10 lb.  | 1  | Loading, heavy, undermount  |
-| Medium Machine Gun | 300¤ |  2d8 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (300 shots)  |
-| Machine light cannon | 300¤ |  2d10 bludgeoning |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, reload (180 shots)  |
+| Medium Machine Gun | 300¤ |  2d8 piercing |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, feed (300 shots)  |
+| Machine light cannon | 300¤ |  2d10 bludgeoning |  100/400 | 30 lb.  | 1  | Auto-heavy (2d8), heavy, feed (180 shots)  |
 | Rocket launcher | 450¤ |  6d6 bludgeoning |  200/800 | 20 lb.  | 1  | AP, direct (8d6+6), exp (5 ft.), heavy, loading, undermount  |
 | Rotary cannon | 500¤ |  3d6 piercing  |  100/400 | 65 lb.  | 1  | Auto-heavy (Special), heavy, feed (400 shots)  |
 | Flamethrower | 1,000¤ |  2d6 fire  |  Special* | 20 lb.  | 1  | Heavy, reload (10 shots), undermount  |
@@ -325,8 +325,13 @@ using.
 
 | Weapon  | Cost |   Damage | Range | WT. | TL | Properties |
 | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- |
-| Content Cell  | Content Cell  | Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |  Content Cell  |  Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Air dart pistol | 150¤  | Special*  | 20/100 | 4 lb.  | 1  | Light, loading (special), undermount |
+| Break-action shot pistol  | 300¤  |  1d10 piercing  |  25/50  | 3 lb.  | 0 | Breech (2 shots), shotgun, undermount  |
+| Capsicum spray | 55¤  |  Special*  |  10/40  | 2 lb.  | 1 | Breach (Special), Light  |
+| Caseless pistol | 500¤  |  1d8 piercing  |  50/250  | 2 lb.  | 1 | Light, reload (16 shots)  |
+| Electroshock gun| 450¤  |  Special*  |  10  | 3 lb.  | 1 | Light, reload (2-M)  |
+| Grappling Hook  | 50¤ |  1d6 special*  |  25/100 | 2 lb.  | 1  | Loading, undermount  |
+| High-calibre autoloader  | 250¤ |  1d8 piercing  |  40/160 | 2 lb.  | 1  | Reload (8 shots)  |
 
 ### Small Arms, Two-Handed
 These are larger, slightly clumsier weapons usually preferred
