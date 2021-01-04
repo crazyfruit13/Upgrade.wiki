@@ -1,1 +1,0 @@
-### [Offical Development Website](http://playupgrade.ml/home/) 
