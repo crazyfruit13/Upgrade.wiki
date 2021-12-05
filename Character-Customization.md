@@ -70,7 +70,7 @@ money’s presence.
 > * **Tool Proficiencies.** One musical instrument or artisan tool
 > * **Languages.** Two languages of your choice
 > * **Equipment.** A set of fine clothes, 100 credits in a fancy, leather wallet
-> * **Background Feature: Glitterboy/girl.** As a member of one of the elite families of Mementos, you may pass through checkpoints without paying bribes or being subjected to questioning & searches, mingle among the glitterfolk unquestioned, and impress those on the lookout for wealthy patrons. You are welcome in the Upper City and may stay there after dark without being harassed or evicted. Your word is accepted over others' without question, and any corruption among police or government officials tends to work in your favor, not against you—at least until you make some effort to expose it.
+> * **Background Feature: Glitterfolx.** As a member of one of the elite families of Mementos, you may pass through checkpoints without paying bribes or being subjected to questioning & searches, mingle among the glitterfolx unquestioned, and impress those on the lookout for wealthy patrons. You are welcome in the Upper City and may stay there after dark without being harassed or evicted. Your word is accepted over others' without question, and any corruption among police or government officials tends to work in your favor, not against you—at least until you make some effort to expose it.
 
 > ## BRUISER
 > This is not a record of your physical capacity. You may not
