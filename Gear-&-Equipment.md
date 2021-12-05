@@ -1607,7 +1607,7 @@ alter it.
 Public access to the information contained in the electronic copies of these documents posted on this web site is being denied pursuant to Exemption 1 of the Freedom of Information Act (FOIA), 5 U.S.C. §552 (b)(6), and the Company's implementing regulations at 34 CFR 5.71(a). If you believe this to be a mistake, please email Support@AtlasMacrotechnology.Gov. Thank you. 
 ***
 
-# GEAR (Partially provided by Charlie Miles @Sknapp Attack, thank you!)
+# GEAR (Partially provided by @Sknapp Attack, thank you!)
 
 Like weapons and armor, players can often field more powerful
 equipment dependent on their mission parameters.
